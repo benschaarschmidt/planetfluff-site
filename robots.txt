@@ -1,3 +1,3 @@
 User-agent: *
-Disallow: /
-# Vorschau, bis Ben den Launch freigibt. Danach: Allow: / und Sitemap wieder eintragen.
+Allow: /
+Sitemap: https://planetfluff.zuselab.com/sitemap.xml
