@@ -209,3 +209,4 @@ a.sbtn:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 8p
   .dimg::after{display:none}
 }
 .ribbon.big{left:auto;right:14px}
+.sc-soon{margin:14px 0 0;color:var(--lila);font:500 17px var(--disp)}
