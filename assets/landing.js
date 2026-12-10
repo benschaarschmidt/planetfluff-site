@@ -1,0 +1,56 @@
+/* Planet Fluff landing: starfield, parallax, catchable fluffs, scroll reveal. No tracking, no storage. */
+(function(){
+  var d=document,w=window;
+  d.documentElement.classList.remove('no-js');
+  var reduce=w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* reveal on scroll */
+  var rv=d.querySelectorAll('.rv');
+  if(reduce||!('IntersectionObserver' in w)){rv.forEach(function(e){e.classList.add('in')})}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});rv.forEach(function(e){io.observe(e)})}
+
+  /* catch a fluff */
+  var cnt=0,score=d.getElementById('score');
+  d.querySelectorAll('.fl').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(b.classList.contains('caught'))return;
+      var r=b.getBoundingClientRect(),h=b.parentNode.getBoundingClientRect(),p=d.createElement('span');
+      p.className='pop';p.textContent='+50';p.style.left=(r.left-h.left+r.width/2)+'px';p.style.top=(r.top-h.top)+'px';
+      b.parentNode.appendChild(p);setTimeout(function(){p.remove()},1000);
+      cnt+=50;if(score){score.textContent=cnt;score.parentNode.hidden=false}
+      if(reduce){b.style.visibility='hidden'}else{b.classList.add('caught')}
+      setTimeout(function(){b.classList.remove('caught');b.style.visibility=''},reduce?2500:4200);
+    });
+  });
+
+  if(reduce)return;
+
+  /* starfield with parallax */
+  var c=d.getElementById('stars');if(!c||!c.getContext)return;
+  var x=c.getContext('2d'),S=[],W,H,dpr=Math.min(w.devicePixelRatio||1,2),sy=0,mx=0,my=0,t=0,run=true;
+  function size(){W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.round(Math.min(220,W*H/6500));S=[];
+    for(var i=0;i<n;i++){var z=Math.random();S.push({x:Math.random()*W,y:Math.random()*H*1.6,z:z,r:.4+z*1.5,p:Math.random()*6.3,
+      col:Math.random()<.15?'155,233,255':(Math.random()<.15?'205,184,245':'255,255,255')})}}
+  function draw(){
+    if(!run)return;t+=.016;x.clearRect(0,0,W,H);
+    for(var i=0;i<S.length;i++){var s=S[i],k=.15+s.z*.6,
+      yy=((s.y-sy*k*.35+my*s.z*12)%(H*1.6)+H*1.6)%(H*1.6)-H*.3,xx=s.x+mx*s.z*16;
+      var a=.35+.65*Math.abs(Math.sin(t*(.6+s.z)+s.p));
+      x.beginPath();x.arc(xx,yy,s.r,0,6.283);x.fillStyle='rgba('+s.col+','+a*(.4+s.z*.6)+')';x.fill()}
+    requestAnimationFrame(draw)}
+  size();draw();
+  w.addEventListener('resize',size,{passive:true});
+  w.addEventListener('scroll',function(){sy=w.scrollY},{passive:true});
+  w.addEventListener('pointermove',function(e){mx=e.clientX/W-.5;my=e.clientY/H-.5},{passive:true});
+  d.addEventListener('visibilitychange',function(){var v=!d.hidden;if(v&&!run){run=true;draw()}else run=v});
+
+  /* hero parallax for fluffs + planet */
+  var hero=d.querySelector('.hero2'),pl=d.querySelector('.planet-wrap'),fl=d.querySelector('.fluffs');
+  if(hero&&pl&&fl){w.addEventListener('scroll',function(){var y=w.scrollY;if(y>H)return;
+    pl.style.translate='0 '+(y*.18)+'px';fl.style.translate='0 '+(y*-.12)+'px'},{passive:true})}
+})();
+/* concept reveal toggle (works with reduced motion too) */
+(function(){document.querySelectorAll('.reveal').forEach(function(b){
+  var lbl=b.textContent,alt=b.getAttribute('data-hide')||(document.documentElement.lang==='en'?'Hide concept':'Wieder verstecken');
+  b.addEventListener('click',function(){var a=b.closest('.art'),o=a.classList.toggle('open');b.setAttribute('aria-pressed',o);b.textContent=o?alt:lbl})})})();
