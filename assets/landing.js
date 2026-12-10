@@ -50,7 +50,19 @@
   if(hero&&pl&&fl){w.addEventListener('scroll',function(){var y=w.scrollY;if(y>H)return;
     pl.style.translate='0 '+(y*.18)+'px';fl.style.translate='0 '+(y*-.12)+'px'},{passive:true})}
 })();
-/* concept reveal toggle (works with reduced motion too) */
-(function(){document.querySelectorAll('.reveal').forEach(function(b){
-  var lbl=b.textContent,alt=b.getAttribute('data-hide')||(document.documentElement.lang==='en'?'Hide concept':'Wieder verstecken');
-  b.addEventListener('click',function(){var a=b.closest('.art'),o=a.classList.toggle('open');b.setAttribute('aria-pressed',o);b.textContent=o?alt:lbl})})})();
+/* vacuum concept showcase: edition tabs (both editions visible without JS) */
+(function(){var sc=document.getElementById('sauger');if(!sc)return;
+  var tabs=[].slice.call(sc.querySelectorAll('[role=tab]'));if(!tabs.length)return;
+  document.documentElement.classList.add('js');
+  function sel(t,focus){tabs.forEach(function(x){var on=x===t,p=document.getElementById(x.getAttribute('aria-controls'));
+    x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;
+    if(on){p.hidden=false;p.classList.remove('show');void p.offsetWidth;p.classList.add('show')}else{p.hidden=true}});
+    sc.setAttribute('data-ed',t.id.replace('tab-',''));if(focus)t.focus()}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});
+    t.addEventListener('keydown',function(e){var k=e.key,n=null;
+      if(k==='ArrowRight')n=tabs[(i+1)%tabs.length];else if(k==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+      else if(k==='Home')n=tabs[0];else if(k==='End')n=tabs[tabs.length-1];
+      if(n){e.preventDefault();sel(n,true)}})});
+  var pre=function(){sc.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})};
+  sc.querySelector('[role=tablist]').addEventListener('pointerenter',pre,{once:true});sc.querySelector('[role=tablist]').addEventListener('focusin',pre,{once:true});
+  sel(tabs[0]);sc.querySelector('.ed.show')&&sc.querySelector('.ed.show').classList.remove('show')})();
