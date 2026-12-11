@@ -9,4 +9,10 @@
   <url><loc>https://planetfluff.zuselab.com/impressum.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://planetfluff.zuselab.com/datenschutz.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://planetfluff.zuselab.com/en/privacy.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://planetfluff.zuselab.com/halter.html</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.zuselab.com/halter.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.zuselab.com/en/holder.html"/></url>
+  <url><loc>https://planetfluff.zuselab.com/en/holder.html</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.zuselab.com/halter.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.zuselab.com/en/holder.html"/></url>
 </urlset>
