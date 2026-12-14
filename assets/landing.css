@@ -210,3 +210,21 @@ a.sbtn:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 8p
 }
 .ribbon.big{left:auto;right:14px}
 .sc-soon{margin:14px 0 0;color:var(--lila);font:500 17px var(--disp)}
+
+/* Jetzt testen / Try it now */
+.trynow{position:relative}
+.trygrid{display:grid;gap:18px}
+@media(min-width:760px){.trygrid{grid-template-columns:repeat(2,1fr)}}
+.trycard{display:flex;flex-direction:column;padding:26px}
+.tryhead{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.tryhead svg{width:34px;height:34px;color:var(--cyan);flex:none}
+.tryhead small{display:block;color:var(--mut);font-size:13px;font-weight:600}
+.tryhead h3{margin:0}
+.trysteps{margin:6px 0 20px;padding-left:22px;color:var(--mut);line-height:1.55}
+.trysteps li{margin:0 0 8px}
+.trysteps a,.tryholder a,.trynote a{color:var(--cyan)}
+.trysteps b{color:var(--ink)}
+.trybtn{align-self:flex-start;margin-top:auto}
+.trynote{margin:12px 0 0;font-size:14px;color:var(--mut)}
+.trynote.wait{color:var(--gold);font-weight:700}
+.tryholder{margin:22px 0 0;color:var(--mut);max-width:760px}
