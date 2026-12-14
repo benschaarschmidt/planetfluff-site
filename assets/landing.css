@@ -228,3 +228,10 @@ a.sbtn:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 8p
 .trynote{margin:12px 0 0;font-size:14px;color:var(--mut)}
 .trynote.wait{color:var(--gold);font-weight:700}
 .tryholder{margin:22px 0 0;color:var(--mut);max-width:760px}
+
+/* roadmap: game cards with 3D figures */
+.rm-h{font-size:22px;margin:8px 0 14px;color:var(--cyan)}
+.rm-game{margin-bottom:34px}
+.tc.gc .figs{display:flex;gap:4px;height:104px;margin:-6px 0 10px}
+.tc.gc .figs img{height:104px;width:104px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45));transition:transform .4s}
+.tc.gc:hover .figs img{transform:translateY(-4px) rotate(-3deg) scale(1.06)}
