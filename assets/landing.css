@@ -212,7 +212,7 @@ a.sbtn:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 8p
 .sc-soon{margin:14px 0 0;color:var(--lila);font:500 17px var(--disp)}
 
 /* Jetzt testen / Try it now */
-.trynow{position:relative}
+.trynow{position:relative;scroll-margin-top:72px}
 .trygrid{display:grid;gap:18px}
 @media(min-width:760px){.trygrid{grid-template-columns:repeat(2,1fr)}}
 .trycard{display:flex;flex-direction:column;padding:26px}
