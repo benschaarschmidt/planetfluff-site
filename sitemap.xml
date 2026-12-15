@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://planetfluff.zuselab.com/</loc><lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.zuselab.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.zuselab.com/en/"/></url>
-  <url><loc>https://planetfluff.zuselab.com/en/</loc><lastmod>2026-12-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.zuselab.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.zuselab.com/en/"/></url>
-  <url><loc>https://planetfluff.zuselab.com/impressum.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://planetfluff.zuselab.com/datenschutz.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://planetfluff.zuselab.com/en/privacy.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://planetfluff.zuselab.com/halter.html</loc><lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.zuselab.com/halter.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.zuselab.com/en/holder.html"/></url>
-  <url><loc>https://planetfluff.zuselab.com/en/holder.html</loc><lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.zuselab.com/halter.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.zuselab.com/en/holder.html"/></url>
+  <url><loc>https://planetfluff.com/</loc><lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.com/en/"/></url>
+  <url><loc>https://planetfluff.com/en/</loc><lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.com/en/"/></url>
+  <url><loc>https://planetfluff.com/impressum.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://planetfluff.com/datenschutz.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://planetfluff.com/en/privacy.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://planetfluff.com/halter.html</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.com/halter.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.com/en/holder.html"/></url>
+  <url><loc>https://planetfluff.com/en/holder.html</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planetfluff.com/halter.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planetfluff.com/en/holder.html"/></url>
 </urlset>
