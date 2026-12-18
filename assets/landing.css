@@ -317,3 +317,10 @@ nav.main .menu a{white-space:nowrap}
 @media(min-width:860px) and (max-width:1000px){nav.main .menu a{padding:8px 7px;font-size:14.5px}}
 .fc-front .badge{background-color:rgba(9,5,34,.86);box-shadow:0 2px 10px rgba(0,0,0,.35)}
 .fc-front .badge.b-ks{background-color:var(--gold)}
+/* Handy: Kacheln je Gruppe als Wischreihe statt endloser Spalte */
+@media(max-width:619.98px){
+  .fc-grid{grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin-inline:-20px;padding:4px 20px 14px;scroll-padding-inline:20px;scrollbar-width:none}
+  .fc-grid::-webkit-scrollbar{display:none}
+  .fc{scroll-snap-align:start}
+  .no-js .fc-grid{grid-auto-flow:row;grid-auto-columns:auto;overflow:visible}
+}
