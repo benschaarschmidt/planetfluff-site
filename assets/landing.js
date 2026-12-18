@@ -82,3 +82,23 @@
     b.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-pressed')==='true'){set(b,false)}});
   });
 })();
+
+/* Burger-Menü (unter 860 px): aria-expanded, ESC schließt, Link-Klick schließt, Hintergrund scrollt nicht */
+(function(){
+  var d=document,root=d.documentElement,b=d.querySelector('.burger'),m=d.getElementById('hauptmenu'),hd=d.querySelector('header.top');
+  if(!b||!m)return;
+  function isOpen(){return b.getAttribute('aria-expanded')==='true'}
+  function set(open,focusBtn){
+    b.setAttribute('aria-expanded',open?'true':'false');
+    root.classList.toggle('menu-open',open);
+    if(open){var a=m.querySelector('a');if(a)a.focus({preventScroll:true})}
+    else if(focusBtn)b.focus();
+  }
+  b.addEventListener('click',function(){set(!isOpen())});
+  m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&isOpen()){e.preventDefault();set(false,true)}});
+  hd.addEventListener('focusout',function(e){if(isOpen()&&e.relatedTarget&&!hd.contains(e.relatedTarget))set(false)});
+  var mq=window.matchMedia('(max-width:859.98px)');
+  var onMq=function(e){if(!e.matches&&isOpen())set(false)};
+  if(mq.addEventListener)mq.addEventListener('change',onMq);else if(mq.addListener)mq.addListener(onMq);
+})();

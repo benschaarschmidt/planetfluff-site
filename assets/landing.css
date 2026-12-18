@@ -283,3 +283,37 @@ a.sbtn:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 8p
   .fc-btn[aria-pressed=true] .fc-front{opacity:0;visibility:hidden}
   .fc-front{transition:opacity .25s}
 }
+
+/* Gliederung 2026-12-18: Anker unter der festen Kopfzeile, Bild-Kacheln für geplante Inhalte, Kontaktzeile */
+main section[id]{scroll-margin-top:68px}
+.fc-front .fc-art{display:flex;align-items:center;justify-content:center;gap:4%;width:100%;aspect-ratio:4/3;flex:none;background:radial-gradient(circle at 50% 62%,rgba(155,107,255,.38),transparent 62%),linear-gradient(160deg,#2c1b7c,#130b44)}
+.fc-front .fc-art img{width:38%;max-width:160px;height:auto;aspect-ratio:1/1;object-fit:contain;filter:drop-shadow(0 12px 16px rgba(0,0,0,.45))}
+.fc-front .fc-art svg{width:30%;max-width:120px;height:auto;aspect-ratio:1/1;color:var(--cyan);filter:drop-shadow(0 0 18px rgba(63,227,236,.35))}
+.trycontact{margin-top:10px}
+
+/* Kopfzeile: Desktop-Leiste, unter 860 px Burger-Menü */
+nav.main .menu{display:flex;align-items:center;gap:4px}
+nav.main .menu a{white-space:nowrap}
+.burger{display:none}
+@media(max-width:859.98px){
+  nav.main{gap:10px}
+  .burger{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);cursor:pointer}
+  .burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;border-radius:2px;background:currentColor;transition:transform .25s,opacity .2s}
+  .burger span{position:relative}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0}
+  .burger span::before{top:-6px}.burger span::after{top:6px}
+  .burger[aria-expanded=true] span{background:transparent}
+  .burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+  .burger:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+  nav.main .menu{position:absolute;top:100%;left:0;right:0;height:calc(100vh - 60px);height:calc(100dvh - 60px);flex-direction:column;align-items:stretch;gap:6px;padding:18px 20px calc(28px + env(safe-area-inset-bottom));background:#0a0627;border-top:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s}
+  .menu-open nav.main .menu{visibility:visible;opacity:1;transform:none;transition:opacity .2s,transform .2s}
+  nav.main .menu a{font-size:21px;padding:14px 18px;border-radius:16px;color:var(--ink);border:1px solid transparent}
+  nav.main .menu a:hover,nav.main .menu a:focus-visible{background:rgba(63,227,236,.1);border-color:rgba(63,227,236,.35)}
+  nav.main .menu a.hl{color:var(--gold)}
+  html.menu-open,html.menu-open body{overflow:hidden}
+  .no-js .burger{display:none}
+}
+@media(min-width:860px) and (max-width:1000px){nav.main .menu a{padding:8px 7px;font-size:14.5px}}
+.fc-front .badge{background-color:rgba(9,5,34,.86);box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.fc-front .badge.b-ks{background-color:var(--gold)}

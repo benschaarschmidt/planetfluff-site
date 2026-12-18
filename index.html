@@ -27,12 +27,12 @@
 <meta property="og:image:alt" content="Konzeptbild: Ein Kind saugt mit dem rosa Planet-Fluff-Sauger mit Spiel-Display. Bald auf Kickstarter.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/landing.css?v=20261218c">
+<link rel="stylesheet" href="assets/site.css?v=20261218d">
+<link rel="stylesheet" href="assets/landing.css?v=20261218d">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MobileApplication","name":"Planet Fluff","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","inLanguage":["de","en"],"description":"Planet Fluff macht Staubsaugen zum Spiel: Staubwesen auf dem eigenen Boden entdecken und mit dem laufenden Sauger einfangen.","url":"https://planetfluff.com/","image":"https://planetfluff.com/assets/og-sauger.jpg"}
 </script>
-<script defer src="assets/landing.js"></script>
+<script defer src="assets/landing.js?v=20261218d"></script>
 </head>
 <body class="lp">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -47,13 +47,16 @@
   <div class="wrap">
     <a class="brand" href="#top"><img src="apple-touch-icon.png" alt="" width="34" height="34">Planet Fluff</a>
     <nav class="main" aria-label="Hauptnavigation">
-      <a class="hide-s" href="#so-gehts">So geht's</a>
-      <a class="hide-s" href="#features">Spielinhalte</a>
-      <a class="hide-s" href="#was-kommt">Was kommt</a>
-      <a class="hide-s hl" href="#sauger">Unser Sauger</a>
-      <a class="hide-s" href="#eltern">Für Eltern</a>
-      <a class="hide-s" href="#fragen">Fragen</a>
+      <div class="menu" id="hauptmenu">
+        <a href="#so-gehts">So geht's</a>
+        <a href="#features">Spielinhalte</a>
+        <a href="#eltern">Für Eltern</a>
+        <a class="hl" href="#sauger">Unser Sauger</a>
+        <a href="#testen">Jetzt testen</a>
+        <a href="#fragen">Fragen</a>
+      </div>
       <a class="lang" href="en/" hreflang="en" lang="en" title="English version">EN</a>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="hauptmenu" aria-label="Menü"><span aria-hidden="true"></span></button>
     </nav>
   </div>
 </header>
@@ -80,7 +83,7 @@
     </div>
     <div class="cta-row">
       <a class="btn pri" href="#testen">Jetzt testen ↓</a>
-      <a class="btn ghost" href="#was-kommt">Was noch kommt ✦</a>
+      <a class="btn ghost" href="#features">Alle Spielinhalte ✦</a>
     </div>
     <p class="hint">Tipp: Tippt auf die Fluffs. <span hidden>Gefangen: <b id="score">0</b> Punkte</span></p>
   </div>
@@ -90,37 +93,6 @@
   <span>Fussel</span><span>Krümel</span><span>Wollmaus</span><span>Funkelchen</span><span>Flockenbär</span><span>Mottenmuff</span><span>Haarwuschel</span><span>Staubkönig Grau</span><span>Brösel</span><span>Unterbett-Titan</span>
   <span>Fussel</span><span>Krümel</span><span>Wollmaus</span><span>Funkelchen</span><span>Flockenbär</span><span>Mottenmuff</span><span>Haarwuschel</span><span>Staubkönig Grau</span><span>Brösel</span><span>Unterbett-Titan</span>
 </div></div>
-
-<section class="trynow" id="testen">
-  <div class="wrap">
-    <p class="eyebrow">Jetzt testen</p>
-    <h2>Probiert Planet Fluff schon heute aus.</h2>
-    <p class="intro">Die App ist noch im Test, aber ihr könnt sie schon jetzt kostenlos installieren. Euer Feedback hilft uns direkt weiter.</p>
-    <div class="trygrid">
-      <article class="card trycard" id="testen-iphone">
-        <div class="tryhead"><svg aria-hidden="true"><use href="#i-apple"/></svg><div><small>iPhone</small><h3>Über TestFlight</h3></div></div>
-        <ol class="trysteps">
-          <li>Apples kostenlose App <a href="https://apps.apple.com/app/testflight/id899247664" rel="noopener">TestFlight</a> aus dem App Store installieren.</li>
-          <li>Den Einladungslink unten auf dem iPhone öffnen und „Annehmen“ tippen.</li>
-          <li>In TestFlight auf „Installieren“ tippen.</li>
-        </ol>
-        <a class="btn pri trybtn" href="https://testflight.apple.com/join/a54xf4T2" rel="noopener">iPhone-Test öffnen</a>
-        <p class="trynote">Braucht iOS 17 oder neuer.</p>
-      </article>
-      <article class="card trycard" id="testen-android">
-        <div class="tryhead"><svg aria-hidden="true"><use href="#i-play"/></svg><div><small>Android</small><h3>Über Google Play</h3></div></div>
-        <ol class="trysteps">
-          <li>Der Google Group <a href="https://groups.google.com/g/planetfluff-testers" rel="noopener">planetfluff-testers</a> beitreten.</li>
-          <li>Mit <b>demselben Google-Konto</b> die <a href="https://play.google.com/apps/testing/com.wunderwerk.planetfluff" rel="noopener">Test-Seite bei Google Play</a> öffnen und „Tester werden“ tippen.</li>
-          <li>Planet Fluff im Play Store installieren.</li>
-        </ol>
-        <a class="btn pri trybtn" href="https://groups.google.com/g/planetfluff-testers" rel="noopener">Schritt 1: Gruppe beitreten</a>
-        <p class="trynote">Wir sammeln gerade Tester für den Start bei Google Play. Jeder neue Tester hilft uns direkt. Für AR nutzt die App ARCore (Google Play-Dienste für AR).</p>
-      </article>
-    </div>
-    <p class="tryholder">Für ein optimales Spielerlebnis empfehlen wir einen Halter am Sauger: <a href="halter.html">Halter zum Selbstdrucken oder Kaufen</a>. Ohne Halter könnt ihr das Handy auch in der Hand halten, dann gibt es halbe Punkte.</p>
-  </div>
-</section>
 
 <section id="so-gehts">
   <div class="wrap center">
@@ -189,22 +161,6 @@
           </span>
         </button>
       </div>
-      <div class="fc rv" data-fc="jeder-sauger">
-        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-jeder-sauger-back">
-          <span class="fc-inner">
-            <span class="fc-front">
-              <img src="assets/kacheln/jeder-sauger.webp?v=20261218" alt="Handy im Halter am Rohr eines klassischen Bodenstaubsaugers mit Kabel" width="800" height="600" loading="lazy" decoding="async">
-              <span class="fc-title">Jeder Sauger mit Rohr passt</span>
-              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
-            </span>
-            <span class="fc-back" id="fc-jeder-sauger-back">
-              <span class="fc-title">Jeder Sauger mit Rohr passt</span>
-              <span class="fc-text">Egal welche Marke: Planet Fluff läuft mit jedem Staubsauger mit Saugrohr, klassisch mit Kabel genauso wie mit Akku. Das lange Rohr eines Bodenstaubsaugers eignet sich sogar besonders gut. Am Sauger wird nichts verändert. Saugroboter werden nicht unterstützt.</span>
-              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
-            </span>
-          </span>
-        </button>
-      </div>
       <div class="fc rv" data-fc="punkte">
         <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-punkte-back">
           <span class="fc-inner">
@@ -216,6 +172,22 @@
             <span class="fc-back" id="fc-punkte-back">
               <span class="fc-title">Punkte, Combos und Level</span>
               <span class="fc-text">Jedes eingesaugte Wesen bringt Punkte, aber nur bei laufendem Motor. Wer schnell hintereinander fängt, baut eine Combo bis zum Faktor 2,5 auf. Die Punkte sind zugleich Erfahrung: Mit ihnen steigt ihr Level für Level auf. Rennen hilft nicht, zu schnelle Bewegungen geben keine Punkte.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="flusen">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-flusen-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="assets/kacheln/flusen.webp?v=20261218" alt="Staubwesen sitzt auf einem Berg goldener Flusen, daneben eine Wollmaus" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Flusen: die Spielwährung</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-flusen-back">
+              <span class="fc-title">Flusen: die Spielwährung</span>
+              <span class="fc-text">Für jeden Erfahrungspunkt gibt es einen Flusen. Flusen verdient man nur durch Saugen, in der Happy Hour doppelt. Ausgeben könnt ihr sie in der Sammlung: für Saugkopf-Effekte und Themen, um das nächste Wesen freizuholen, eine gerissene Serie zu retten oder Welten freizuschalten. Flusen sind die einzige Währung im Spiel.</span>
               <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
             </span>
           </span>
@@ -253,6 +225,74 @@
           </span>
         </button>
       </div>
+      <div class="fc rv" data-fc="effekte">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-effekte-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="assets/kacheln/effekte.webp?v=20261218" alt="Saugkopf mit leuchtendem Ring in Cyan, darüber Ringe in Eisblau, Glut und Violett" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Saugkopf-Effekte und Titel</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-effekte-back">
+              <span class="fc-title">Saugkopf-Effekte und Titel</span>
+              <span class="fc-text">Der Saugkopf bekommt im Kamerabild einen leuchtenden Ring: Neon, Eisblau, Glut oder Violett. Effekte, Titel und App-Themen verdient ihr euch über Bedingungen, etwa eine Serie von drei Tagen oder 100 m² gesaugte Fläche, oder ihr kauft sie mit Flusen. Alles rein kosmetisch.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="tageszeit">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-tageszeit-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="assets/kacheln/tageszeit.webp?v=20261218" alt="Links verschlafener Morgen mit Sonne, rechts leuchtende Wesen unter dem Mond, in der Mitte ein Gast mit Koffer" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Tageszeiten und Wochenend-Gast</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-tageszeit-back">
+              <span class="fc-title">Tageszeiten und Wochenend-Gast</span>
+              <span class="fc-text">Morgens zwischen 6 und 10 Uhr sind die Wesen verschlafen und leichter zu fangen. Abends zwischen 19 und 23 Uhr leuchten sie. Am Wochenende kommt ein Gast aus einer anderen Welt zu Besuch. Dafür zählt nur die Uhrzeit, kein Standort und kein Wetter.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="raeume">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-raeume-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="assets/kacheln/raeume.webp?v=20261218" alt="Aufgeschnittenes Haus mit Kinderzimmer, Küche und Wohnzimmer, in jedem Raum ein Staubwesen" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Räume und Wohnungen</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-raeume-back">
+              <span class="fc-title">Räume und Wohnungen</span>
+              <span class="fc-text">Legt eure Räume an, zum Beispiel Kinderzimmer oder Küche. Die App erkennt den Raum beim Saugen wieder und merkt sich, wie viel dort gesaugt wurde. In der Fluff Family gelten die Räume für alle, auch bei mehreren Wohnungen. Die Karten eines Raums bleiben auf dem Gerät.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="laden">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-laden-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <span class="fc-art" aria-hidden="true"><img src="assets/fluffs3d/wollmaus.webp" alt="" width="320" height="320" loading="lazy" decoding="async"></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">Laden und Teppich-Kunst</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-laden-back">
+              <span class="fc-title">Laden und Teppich-Kunst</span>
+              <span class="fc-text">In Planung: Ein Laden, in dem ihr mit Flusen einkauft, ein Wanderhändler mit Rabatt und Bilder, die ihr in den Teppich saugt.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <h3 class="rm-h" id="g-spielarten">Spielarten und Events</h3>
+    <div class="fc-grid">
       <div class="fc rv" data-fc="missionen">
         <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-missionen-back">
           <span class="fc-inner">
@@ -301,65 +341,17 @@
           </span>
         </button>
       </div>
-      <div class="fc rv" data-fc="tageszeit">
-        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-tageszeit-back">
+      <div class="fc rv" data-fc="weihnachten">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-weihnachten-back">
           <span class="fc-inner">
             <span class="fc-front">
-              <img src="assets/kacheln/tageszeit.webp?v=20261218" alt="Links verschlafener Morgen mit Sonne, rechts leuchtende Wesen unter dem Mond, in der Mitte ein Gast mit Koffer" width="800" height="600" loading="lazy" decoding="async">
-              <span class="fc-title">Tageszeiten und Wochenend-Gast</span>
+              <img src="assets/kacheln/weihnachten.webp?v=20261218" alt="Flusen-Wichtel und Flusen-Rentier im Schnee" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Weihnachtszeit</span>
               <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
             </span>
-            <span class="fc-back" id="fc-tageszeit-back">
-              <span class="fc-title">Tageszeiten und Wochenend-Gast</span>
-              <span class="fc-text">Morgens zwischen 6 und 10 Uhr sind die Wesen verschlafen und leichter zu fangen. Abends zwischen 19 und 23 Uhr leuchten sie. Am Wochenende kommt ein Gast aus einer anderen Welt zu Besuch. Dafür zählt nur die Uhrzeit, kein Standort und kein Wetter.</span>
-              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
-            </span>
-          </span>
-        </button>
-      </div>
-      <div class="fc rv" data-fc="flusen">
-        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-flusen-back">
-          <span class="fc-inner">
-            <span class="fc-front">
-              <img src="assets/kacheln/flusen.webp?v=20261218" alt="Staubwesen sitzt auf einem Berg goldener Flusen, daneben eine Wollmaus" width="800" height="600" loading="lazy" decoding="async">
-              <span class="fc-title">Flusen: die Spielwährung</span>
-              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
-            </span>
-            <span class="fc-back" id="fc-flusen-back">
-              <span class="fc-title">Flusen: die Spielwährung</span>
-              <span class="fc-text">Für jeden Erfahrungspunkt gibt es einen Flusen. Flusen verdient man nur durch Saugen, in der Happy Hour doppelt. Ausgeben könnt ihr sie in der Sammlung: für Saugkopf-Effekte und Themen, um das nächste Wesen freizuholen, eine gerissene Serie zu retten oder Welten freizuschalten. Flusen sind die einzige Währung im Spiel.</span>
-              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
-            </span>
-          </span>
-        </button>
-      </div>
-      <div class="fc rv" data-fc="effekte">
-        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-effekte-back">
-          <span class="fc-inner">
-            <span class="fc-front">
-              <img src="assets/kacheln/effekte.webp?v=20261218" alt="Saugkopf mit leuchtendem Ring in Cyan, darüber Ringe in Eisblau, Glut und Violett" width="800" height="600" loading="lazy" decoding="async">
-              <span class="fc-title">Saugkopf-Effekte und Titel</span>
-              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
-            </span>
-            <span class="fc-back" id="fc-effekte-back">
-              <span class="fc-title">Saugkopf-Effekte und Titel</span>
-              <span class="fc-text">Der Saugkopf bekommt im Kamerabild einen leuchtenden Ring: Neon, Eisblau, Glut oder Violett. Effekte, Titel und App-Themen verdient ihr euch über Bedingungen, etwa eine Serie von drei Tagen oder 100 m² gesaugte Fläche, oder ihr kauft sie mit Flusen. Alles rein kosmetisch.</span>
-              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
-            </span>
-          </span>
-        </button>
-      </div>
-      <div class="fc rv" data-fc="raeume">
-        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-raeume-back">
-          <span class="fc-inner">
-            <span class="fc-front">
-              <img src="assets/kacheln/raeume.webp?v=20261218" alt="Aufgeschnittenes Haus mit Kinderzimmer, Küche und Wohnzimmer, in jedem Raum ein Staubwesen" width="800" height="600" loading="lazy" decoding="async">
-              <span class="fc-title">Räume und Wohnungen</span>
-              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
-            </span>
-            <span class="fc-back" id="fc-raeume-back">
-              <span class="fc-title">Räume und Wohnungen</span>
-              <span class="fc-text">Legt eure Räume an, zum Beispiel Kinderzimmer oder Küche. Die App erkennt den Raum beim Saugen wieder und merkt sich, wie viel dort gesaugt wurde. In der Fluff Family gelten die Räume für alle, auch bei mehreren Wohnungen. Die Karten eines Raums bleiben auf dem Gerät.</span>
+            <span class="fc-back" id="fc-weihnachten-back">
+              <span class="fc-title">Weihnachtszeit</span>
+              <span class="fc-text">Vom 20. Dezember bis 6. Januar tragen die Wesen Weihnachtsmützen, es schneit im Spiel, und vom 24. bis 26. Dezember läuft eine Happy Hour mit doppelten Flusen. Die Saison kommt jedes Jahr von selbst wieder und ist kostenlos. Flusen-Wichtel und Flusen-Rentier als Saison-Wesen kommen bald dazu.</span>
               <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
             </span>
           </span>
@@ -394,6 +386,57 @@
             <span class="fc-back" id="fc-babies-back">
               <span class="fc-title">Baby-Flöckchen</span>
               <span class="fc-text">Kommt bald: Ein verlorenes Baby-Flöckchen sitzt im Raum und möchte zurück ins Nest. Ihr bringt es mit dem Sauger behutsam hin, ohne Zeitdruck, höchstens einmal pro Sitzung. Vier Babys sind schon fertig gestaltet: Raupe, Hasi, Küken und Mützenball.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="expeditionen">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-expeditionen-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <span class="fc-art" aria-hidden="true"><img src="assets/fluffs3d/baby_a.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><img src="assets/fluffs3d/xmas_wichtel.webp" alt="" width="320" height="320" loading="lazy" decoding="async"></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">Expeditionen</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-expeditionen-back">
+              <span class="fc-title">Expeditionen</span>
+              <span class="fc-text">In Planung: Jeden Raum Stück für Stück erkunden: Der Nebel lichtet sich über mehrere Sitzungen, am Ende wartet ein Raum-Geheimwesen zum Sammeln.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="spielarten">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-spielarten-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <span class="fc-art" aria-hidden="true"><img src="assets/fluffs3d/kruemelkroll.webp" alt="" width="320" height="320" loading="lazy" decoding="async"></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">Neue Spielarten</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-spielarten-back">
+              <span class="fc-title">Neue Spielarten</span>
+              <span class="fc-text">In Planung: Krümeldiebe jagen, Superkräfte, ein großes Finale mit Bossen und ein geheimes Staubportal.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="flusenkoenig">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-flusenkoenig-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <span class="fc-art" aria-hidden="true"><img src="assets/fluffs3d/staubkoenig.webp" alt="" width="320" height="320" loading="lazy" decoding="async"></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">Der Flusenkönig</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-flusenkoenig-back">
+              <span class="fc-title">Der Flusenkönig</span>
+              <span class="fc-text">In Planung: Eine Geschichte in 10 Folgen, jeden Tag eine. Am Ende gibt es eine Krone zum Sammeln.</span>
               <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
             </span>
           </span>
@@ -487,17 +530,18 @@
           </span>
         </button>
       </div>
-      <div class="fc rv" data-fc="weihnachten">
-        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-weihnachten-back">
+      <div class="fc rv" data-fc="neue-welten">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-neue-welten-back">
           <span class="fc-inner">
             <span class="fc-front">
-              <img src="assets/kacheln/weihnachten.webp?v=20261218" alt="Flusen-Wichtel und Flusen-Rentier im Schnee" width="800" height="600" loading="lazy" decoding="async">
-              <span class="fc-title">Weihnachtszeit</span>
+              <span class="fc-art" aria-hidden="true"><img src="assets/fluffs3d/xmas_rentier.webp" alt="" width="320" height="320" loading="lazy" decoding="async"></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">Neue Welten und Feste</span>
               <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
             </span>
-            <span class="fc-back" id="fc-weihnachten-back">
-              <span class="fc-title">Weihnachtszeit</span>
-              <span class="fc-text">Vom 20. Dezember bis 6. Januar tragen die Wesen Weihnachtsmützen, es schneit im Spiel, und vom 24. bis 26. Dezember läuft eine Happy Hour mit doppelten Flusen. Die Saison kommt jedes Jahr von selbst wieder und ist kostenlos. Flusen-Wichtel und Flusen-Rentier als Saison-Wesen kommen bald dazu.</span>
+            <span class="fc-back" id="fc-neue-welten-back">
+              <span class="fc-title">Neue Welten und Feste</span>
+              <span class="fc-text">In Planung: Bald die erste neue Welt, danach alle paar Monate eine. Jedes Jahr: Ostern mit Eiersuche, Sommer, Halloween und Silvester.</span>
               <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
             </span>
           </span>
@@ -554,9 +598,76 @@
           </span>
         </button>
       </div>
+      <div class="fc rv" data-fc="team-duell">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-team-duell-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <span class="fc-art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 6.5 14 2h3v3l-4.5 4.5M5 14l-2 2 2 2M8 17l-3 3"/></svg></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">WG-Liga und Familien-Duell</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-team-duell-back">
+              <span class="fc-title">WG-Liga und Familien-Duell</span>
+              <span class="fc-text">In Planung: Team gegen Team: Wer holt sich diese Woche den Saug-Pokal? Für WGs, Familien und alle, die gern gewinnen.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="staffel">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-staffel-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <span class="fc-art" aria-hidden="true"><img src="assets/fluffs3d/mottenmuff.webp" alt="" width="320" height="320" loading="lazy" decoding="async"></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">Familien-Staffel und Monster-Wahl</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-staffel-back">
+              <span class="fc-title">Familien-Staffel und Monster-Wahl</span>
+              <span class="fc-text">In Planung: Familien-Staffel, Abstimmung über neue Monster und jeden Monat ein Monster, das ihr euch ausdenkt.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="tv-modus">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-tv-modus-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <span class="fc-art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M10 8.5v5l4-2.5z" fill="currentColor"/></svg></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">TV-Modus</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-tv-modus-back">
+              <span class="fc-title">TV-Modus</span>
+              <span class="fc-text">In Planung: Das Spiel groß auf dem Fernseher, der Sauger ist der Controller. Die ganze Familie schaut zu und feuert an.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
     </div>
-    <h3 class="rm-h" id="g-family">Fluff Family</h3>
+    <h3 class="rm-h" id="g-family">Konto und Fluff Family</h3>
     <div class="fc-grid">
+      <div class="fc rv" data-fc="ohne-konto">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-ohne-konto-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="assets/kacheln/ohne-konto.webp?v=20261218" alt="Bildschirm Profil mit Sauger-Einstellungen" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Ohne Konto, ohne Internet</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-ohne-konto-back">
+              <span class="fc-title">Ohne Konto, ohne Internet</span>
+              <span class="fc-text">Der Spielstand liegt auf dem Gerät. Spielen geht ohne Konto und ohne Internet. Ein Konto ab 16 Jahren braucht ihr nur für Extras: Backup, Ranglisten, Gruppen und Fluff Family. Kinder spielen über das Familienprofil mit. Kamerabild und Ton werden nie gespeichert.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
       <div class="fc rv" data-fc="family">
         <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-family-back">
           <span class="fc-inner">
@@ -590,8 +701,24 @@
         </button>
       </div>
     </div>
-    <h3 class="rm-h" id="g-rund">Rund um den Sauger</h3>
+    <h3 class="rm-h" id="g-rund">Sauger, Halter und mehr</h3>
     <div class="fc-grid">
+      <div class="fc rv" data-fc="jeder-sauger">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-jeder-sauger-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="assets/kacheln/jeder-sauger.webp?v=20261218" alt="Handy im Halter am Rohr eines klassischen Bodenstaubsaugers mit Kabel" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Jeder Sauger mit Rohr passt</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-jeder-sauger-back">
+              <span class="fc-title">Jeder Sauger mit Rohr passt</span>
+              <span class="fc-text">Egal welche Marke: Planet Fluff läuft mit jedem Staubsauger mit Saugrohr, klassisch mit Kabel genauso wie mit Akku. Das lange Rohr eines Bodenstaubsaugers eignet sich sogar besonders gut. Am Sauger wird nichts verändert. Saugroboter werden nicht unterstützt.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
       <div class="fc rv" data-fc="halter-druck">
         <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-halter-druck-back">
           <span class="fc-inner">
@@ -626,17 +753,35 @@
         </button>
         <a class="fc-link" href="halter.html">Zur Übersicht →</a>
       </div>
-      <div class="fc rv" data-fc="ohne-konto">
-        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-ohne-konto-back">
+      <div class="fc rv" data-fc="fluff-clip">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-fluff-clip-back">
           <span class="fc-inner">
             <span class="fc-front">
-              <img src="assets/kacheln/ohne-konto.webp?v=20261218" alt="Bildschirm Profil mit Sauger-Einstellungen" width="800" height="600" loading="lazy" decoding="async">
-              <span class="fc-title">Ohne Konto, ohne Internet</span>
+              <span class="fc-art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="8" height="12" rx="3"/><path d="M12 16v4M8 8H5M8 12H5"/><path d="M19 6c1.3 1.6 1.3 4.4 0 6M17.5 7.5c.6.8.6 2.2 0 3"/></svg></span>
+              <span class="badge b-soon">Bald</span>
+              <span class="fc-title">Fluff-Clip</span>
               <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
             </span>
-            <span class="fc-back" id="fc-ohne-konto-back">
-              <span class="fc-title">Ohne Konto, ohne Internet</span>
-              <span class="fc-text">Der Spielstand liegt auf dem Gerät. Spielen geht ohne Konto und ohne Internet. Ein Konto ab 16 Jahren braucht ihr nur für Extras: Backup, Ranglisten, Gruppen und Fluff Family. Kinder spielen über das Familienprofil mit. Kamerabild und Ton werden nie gespeichert.</span>
+            <span class="fc-back" id="fc-fluff-clip-back">
+              <span class="fc-title">Fluff-Clip</span>
+              <span class="fc-text">In Planung: Ein kleiner Bewegungssensor zum Anklicken ans Saugrohr. Gespielt wird dann auf dem Handy oder dem Fernseher.</span>
+              <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="pluesch">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-pluesch-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <span class="fc-art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+              <span class="badge b-maybe">Vielleicht …</span>
+              <span class="fc-title">Fluff-Plüsch</span>
+              <span class="fc-hint" aria-hidden="true">Antippen zum Umdrehen ↻</span>
+            </span>
+            <span class="fc-back" id="fc-pluesch-back">
+              <span class="fc-title">Fluff-Plüsch</span>
+              <span class="fc-text">Fussel und Co. zum Knuddeln, ganz ohne Staub. Wenn genug von euch das wollen …</span>
               <span class="fc-hint" aria-hidden="true">Zurück ↺</span>
             </span>
           </span>
@@ -656,89 +801,6 @@
 </section>
 <!-- spielinhalte:end -->
 
-
-<section class="roadmap" id="was-kommt">
-  <div class="wrap">
-    <p class="eyebrow">Was kommt</p>
-    <h2>Das ist erst der Anfang.</h2>
-    <p class="intro">Hier seht ihr, woran wir als Nächstes tüfteln. Manches ist fast fertig, manches noch eine Idee.</p>
-    <p class="plan-note">✦ Alles in diesem Bereich sind Pläne. Details können sich noch ändern.</p>
-    <h3 class="rm-h">Im Spiel</h3>
-    <div class="rm rm-game">
-      <article class="tc gc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="figs"><img src="assets/fluffs3d/baby_a.webp" alt="" width="104" height="104" loading="lazy"><img src="assets/fluffs3d/xmas_wichtel.webp" alt="" width="104" height="104" loading="lazy"></div>
-        <h3>Expeditionen</h3>
-        <p>Jeden Raum Stück für Stück erkunden: Der Nebel lichtet sich über mehrere Sitzungen, am Ende wartet ein Raum-Geheimwesen zum Sammeln.</p>
-      </article>
-      <article class="tc gc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="figs"><img src="assets/fluffs3d/wollmaus.webp" alt="" width="104" height="104" loading="lazy"></div>
-        <h3>Laden und Teppich-Kunst</h3>
-        <p>Ein Laden, in dem ihr mit Flusen einkauft, ein Wanderhändler mit Rabatt und Bilder, die ihr in den Teppich saugt.</p>
-      </article>
-      <article class="tc gc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="figs"><img src="assets/fluffs3d/kruemelkroll.webp" alt="" width="104" height="104" loading="lazy"></div>
-        <h3>Neue Spielarten</h3>
-        <p>Krümeldiebe jagen, Superkräfte, ein großes Finale mit Bossen und ein geheimes Staubportal.</p>
-      </article>
-      <article class="tc gc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="figs"><img src="assets/fluffs3d/staubkoenig.webp" alt="" width="104" height="104" loading="lazy"></div>
-        <h3>Der Flusenkönig</h3>
-        <p>Eine Geschichte in 10 Folgen, jeden Tag eine. Am Ende gibt es eine Krone zum Sammeln.</p>
-      </article>
-      <article class="tc gc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="figs"><img src="assets/fluffs3d/mottenmuff.webp" alt="" width="104" height="104" loading="lazy"></div>
-        <h3>Gemeinsam saugen</h3>
-        <p>Familien-Staffel, Abstimmung über neue Monster und jeden Monat ein Monster, das ihr euch ausdenkt.</p>
-      </article>
-      <article class="tc gc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="figs"><img src="assets/fluffs3d/xmas_rentier.webp" alt="" width="104" height="104" loading="lazy"></div>
-        <h3>Neue Welten und Feste</h3>
-        <p>Bald die erste neue Welt, danach alle paar Monate eine. Jedes Jahr: Ostern mit Eiersuche, Sommer, Halloween, Weihnachten und Silvester.</p>
-      </article>
-    </div>
-    <h3 class="rm-h">Rund ums Spiel</h3>
-    <div class="rm">
-      <a class="tc tc-link rv" href="#sauger">
-        <span class="badge b-ks">Bald auf Kickstarter</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="9" height="7" rx="2"/><path d="M13 9v10M8 19h10a2 2 0 0 1 0 4H8a2 2 0 0 1 0-4z"/></svg></div>
-        <h3>Der Planet-Fluff-Sauger</h3>
-        <p>Stick und Handheld mit eingebautem Spiel-Display, in zwei Designs. <span class="more">Zu den Konzeptbildern ↑</span></p>
-      </a>
-
-      <article class="tc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="8" height="12" rx="3"/><path d="M12 16v4M8 8H5M8 12H5"/><path d="M19 6c1.3 1.6 1.3 4.4 0 6M17.5 7.5c.6.8.6 2.2 0 3"/></svg></div>
-        <h3>Fluff-Clip</h3>
-        <p>Ein kleiner Bewegungssensor zum Anklicken ans Saugrohr. Gespielt wird dann auf dem Handy oder dem Fernseher.</p>
-      </article>
-      <article class="tc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M10 8.5v5l4-2.5z" fill="currentColor"/></svg></div>
-        <h3>TV-Modus</h3>
-        <p>Das Spiel groß auf dem Fernseher, der Sauger ist der Controller. Die ganze Familie schaut zu und feuert an.</p>
-      </article>
-      <article class="tc rv">
-        <span class="badge b-plan">In Planung</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 6.5 14 2h3v3l-4.5 4.5M5 14l-2 2 2 2M8 17l-3 3"/></svg></div>
-        <h3>WG-Liga und Familien-Duell</h3>
-        <p>Team gegen Team: Wer holt sich diese Woche den Saug-Pokal? Für WGs, Familien und alle, die gern gewinnen.</p>
-      </article>
-      <article class="tc rv">
-        <span class="badge b-maybe">Vielleicht …</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div>
-        <h3>Fluff-Plüsch</h3>
-        <p>Fussel und Co. zum Knuddeln, ganz ohne Staub. Wenn genug von euch das wollen …</p>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section class="parents" id="eltern">
   <div class="wrap">
     <p class="eyebrow">Für Eltern</p>
@@ -757,44 +819,11 @@
   </div>
 </section>
 
-<section class="faq" id="fragen">
-  <div class="wrap" style="max-width:820px">
-    <p class="eyebrow">Fragen und Antworten</p>
-    <h2>Gut zu wissen</h2>
-    <details><summary>Welchen Staubsauger brauche ich?</summary><p>Jeden Staubsauger mit Saugrohr, egal von welcher Marke: den klassischen Bodenstaubsauger mit Kabel genauso wie einen Akku-Stielsauger. Das lange Rohr eignet sich dafür sogar besonders gut. Am Sauger wird nichts verändert, alles läuft über das Handy. Saugroboter werden nicht unterstützt.</p></details>
-    <details><summary>Brauche ich eine Halterung?</summary><p>Mit einer Halterung am Saugrohr weiß die App genau, wo der Saugkopf ist, dafür gibt es volle Punkte. Hält man das Handy in der Hand, gibt es die Hälfte. Einen <a href="halter.html">Halter zum Selbstdrucken und passende Halter zum Kaufen</a> findest du auf unserer Halter-Seite.</p></details>
-    <details><summary>Welche Handys werden unterstützt?</summary><p>Für das iPhone braucht ihr iOS 17 oder neuer. Die Android-Version nutzt die AR-Funktionen von Android und ist gerade im Test.</p></details>
-    <details><summary>Wird bei uns zu Hause gefilmt?</summary><p>Nein. Das Kamerabild wird nur live ausgewertet, um den Boden zu erkennen. Es wird nie gespeichert oder übertragen. Auch Ton wird nicht aufgenommen.</p></details>
-    <details><summary>Ab welchem Alter ist Planet Fluff?</summary><p>Ein eigenes Konto mit Rangliste und Backup ist für Spieler ab 16 Jahren gedacht. Jüngere Kinder spielen mit einem Kinderprofil, das die Eltern in Fluff Family anlegen.</p></details>
-    <details><summary>Funktioniert das Spiel ohne Internet?</summary><p>Ja. Der Spielstand liegt auf dem Gerät. Internet braucht ihr nur für freiwillige Extras wie Konto, Backup, Ranglisten und Fluff Family.</p></details>
-    <details><summary>Was kostet Planet Fluff?</summary><p>Planet Fluff ist noch im Test. Was die App kostet, sagen wir rechtzeitig vor dem Start in den Stores.</p></details>
-    <details><summary>Was ist mit dem Planet-Fluff-Sauger?</summary><p>Das ist ein Plan für später: ein echter Akkusauger mit eingebautem Spiel-Display, den wir über Kickstarter starten möchten. Aussehen, Funktionen und Zeitpunkt stehen noch nicht fest. Die Kickstarter-Seite mit Benachrichtigung folgt bald.</p></details>
-    <details><summary>Wann geht es los, und wie können wir mittesten?</summary><p>Bald erscheint Planet Fluff im App Store und bei Google Play. Testen könnt ihr schon jetzt: auf dem iPhone über TestFlight, auf Android über den Testkanal von Google Play. Die Anleitung steht oben unter <a href="#testen">Jetzt testen</a>.</p></details>
-  </div>
-</section>
-
-<section class="final" id="mitmachen">
-  <div class="wrap">
-    <div class="box rv">
-      <img class="icon" src="apple-touch-icon.png" width="120" height="120" alt="App-Symbol von Planet Fluff" loading="lazy">
-      <h2>Bald im App Store und bei Google Play</h2>
-      <p class="intro" style="margin-inline:auto">Ihr wollt nicht warten? Wir suchen Familien, die Planet Fluff vorab testen und uns sagen, was Spaß macht.</p>
-      <div class="storebtns">
-        <a class="sbtn" href="#testen"><span class="tag">Bald</span><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>iPhone</small><b>Bald im App Store</b></span></a>
-        <span class="sbtn off"><span class="tag">Bald</span><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Android</small><b>Bald bei Google Play</b></span></span>
-      </div>
-      <a class="btn pri" href="#testen">Jetzt testen</a>
-      <p class="note">iPhone über TestFlight, Android über Google Play. Fragen? <a href="mailto:planetfluff@zuselab.com">planetfluff@zuselab.com</a></p>
-    </div>
-  </div>
-</section>
-</main>
-
 <section class="showcase" id="sauger" data-ed="classic">
   <div class="wrap">
     <div class="sc-head">
       <p class="eyebrow">Unser eigener Sauger</p>
-      <h2>Unser eigener Sauger: <span class="hl2">Stick &amp; Handheld</span></h2>
+      <h2><span class="hl2">Stick &amp; Handheld</span></h2>
       <p class="sc-tags"><span class="badge b-ks">Bald auf Kickstarter</span><span class="badge b-concept">Konzept</span></p>
       <p class="intro">Unser großer Plan: ein echter Akkusauger mit eingebautem Spiel-Display. Kein Handy am Rohr, kein Aufbau. Einschalten und Fluffs jagen. Als großer Stick für den Boden und als kleiner Handheld für Sofa, Auto und Krümelecken.</p>
     </div>
@@ -832,6 +861,55 @@
     </div>
   </div>
 </section>
+
+<section class="trynow" id="testen">
+  <div class="wrap">
+    <p class="eyebrow">Mitmachen</p>
+    <h2>Probiert Planet Fluff schon heute aus.</h2>
+    <p class="intro">Bald erscheint Planet Fluff im App Store und bei Google Play. Ihr wollt nicht warten? Die App ist noch im Test, aber ihr könnt sie schon jetzt kostenlos installieren. Euer Feedback hilft uns direkt weiter.</p>
+    <div class="trygrid">
+      <article class="card trycard" id="testen-iphone">
+        <div class="tryhead"><svg aria-hidden="true"><use href="#i-apple"/></svg><div><small>iPhone</small><h3>Über TestFlight</h3></div></div>
+        <ol class="trysteps">
+          <li>Apples kostenlose App <a href="https://apps.apple.com/app/testflight/id899247664" rel="noopener">TestFlight</a> aus dem App Store installieren.</li>
+          <li>Den Einladungslink unten auf dem iPhone öffnen und „Annehmen“ tippen.</li>
+          <li>In TestFlight auf „Installieren“ tippen.</li>
+        </ol>
+        <a class="btn pri trybtn" href="https://testflight.apple.com/join/a54xf4T2" rel="noopener">iPhone-Test öffnen</a>
+        <p class="trynote">Braucht iOS 17 oder neuer.</p>
+      </article>
+      <article class="card trycard" id="testen-android">
+        <div class="tryhead"><svg aria-hidden="true"><use href="#i-play"/></svg><div><small>Android</small><h3>Über Google Play</h3></div></div>
+        <ol class="trysteps">
+          <li>Der Google Group <a href="https://groups.google.com/g/planetfluff-testers" rel="noopener">planetfluff-testers</a> beitreten.</li>
+          <li>Mit <b>demselben Google-Konto</b> die <a href="https://play.google.com/apps/testing/com.wunderwerk.planetfluff" rel="noopener">Test-Seite bei Google Play</a> öffnen und „Tester werden“ tippen.</li>
+          <li>Planet Fluff im Play Store installieren.</li>
+        </ol>
+        <a class="btn pri trybtn" href="https://groups.google.com/g/planetfluff-testers" rel="noopener">Schritt 1: Gruppe beitreten</a>
+        <p class="trynote">Wir sammeln gerade Tester für den Start bei Google Play. Jeder neue Tester hilft uns direkt. Für AR nutzt die App ARCore (Google Play-Dienste für AR).</p>
+      </article>
+    </div>
+    <p class="tryholder">Für ein optimales Spielerlebnis empfehlen wir einen Halter am Sauger: <a href="halter.html">Halter zum Selbstdrucken oder Kaufen</a>. Ohne Halter könnt ihr das Handy auch in der Hand halten, dann gibt es halbe Punkte.</p>
+    <p class="note trycontact">Fragen? <a href="mailto:planetfluff@zuselab.com">planetfluff@zuselab.com</a></p>
+  </div>
+</section>
+
+<section class="faq" id="fragen">
+  <div class="wrap" style="max-width:820px">
+    <p class="eyebrow">Fragen und Antworten</p>
+    <h2>Gut zu wissen</h2>
+    <details><summary>Welchen Staubsauger brauche ich?</summary><p>Jeden Staubsauger mit Saugrohr, egal von welcher Marke: den klassischen Bodenstaubsauger mit Kabel genauso wie einen Akku-Stielsauger. Das lange Rohr eignet sich dafür sogar besonders gut. Am Sauger wird nichts verändert, alles läuft über das Handy. Saugroboter werden nicht unterstützt.</p></details>
+    <details><summary>Brauche ich eine Halterung?</summary><p>Mit einer Halterung am Saugrohr weiß die App genau, wo der Saugkopf ist, dafür gibt es volle Punkte. Hält man das Handy in der Hand, gibt es die Hälfte. Einen <a href="halter.html">Halter zum Selbstdrucken und passende Halter zum Kaufen</a> findest du auf unserer Halter-Seite.</p></details>
+    <details><summary>Welche Handys werden unterstützt?</summary><p>Für das iPhone braucht ihr iOS 17 oder neuer. Die Android-Version nutzt die AR-Funktionen von Android und ist gerade im Test.</p></details>
+    <details><summary>Wird bei uns zu Hause gefilmt?</summary><p>Nein. Das Kamerabild wird nur live ausgewertet, um den Boden zu erkennen. Es wird nie gespeichert oder übertragen. Auch Ton wird nicht aufgenommen.</p></details>
+    <details><summary>Ab welchem Alter ist Planet Fluff?</summary><p>Ein eigenes Konto mit Rangliste und Backup ist für Spieler ab 16 Jahren gedacht. Jüngere Kinder spielen mit einem Kinderprofil, das die Eltern in Fluff Family anlegen.</p></details>
+    <details><summary>Funktioniert das Spiel ohne Internet?</summary><p>Ja. Der Spielstand liegt auf dem Gerät. Internet braucht ihr nur für freiwillige Extras wie Konto, Backup, Ranglisten und Fluff Family.</p></details>
+    <details><summary>Was kostet Planet Fluff?</summary><p>Planet Fluff ist noch im Test. Was die App kostet, sagen wir rechtzeitig vor dem Start in den Stores.</p></details>
+    <details><summary>Was ist mit dem Planet-Fluff-Sauger?</summary><p>Das ist ein Plan für später: ein echter Akkusauger mit eingebautem Spiel-Display, den wir über Kickstarter starten möchten. Aussehen, Funktionen und Zeitpunkt stehen noch nicht fest. Die Kickstarter-Seite mit Benachrichtigung folgt bald.</p></details>
+    <details><summary>Wann geht es los, und wie können wir mittesten?</summary><p>Bald erscheint Planet Fluff im App Store und bei Google Play. Testen könnt ihr schon jetzt: auf dem iPhone über TestFlight, auf Android über den Testkanal von Google Play. Die Anleitung steht oben unter <a href="#testen">Jetzt testen</a>.</p></details>
+  </div>
+</section>
+</main>
 
 <footer>
   <div class="wrap">
