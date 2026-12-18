@@ -237,3 +237,49 @@ a.sbtn:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 8p
 .tc.gc:hover .figs img{transform:translateY(-4px) rotate(-3deg) scale(1.06)}
 
 .tc-ph{display:block;width:100%;height:220px;object-fit:cover;object-position:center 40%;border-radius:14px;margin-bottom:14px}
+
+/* Spielinhalte: Flip-Kacheln (Vorderseite Bild + Titel, Rückseite Erklärung) */
+.spielinhalte{position:relative;padding-top:70px}
+.spielinhalte .plan-note{margin-bottom:22px}
+.spielinhalte .rm-h{margin-top:26px}
+.fc-grid{display:grid;gap:16px;margin-bottom:10px}
+@media(min-width:620px){.fc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.fc-grid{grid-template-columns:repeat(3,1fr)}}
+.fc{position:relative;perspective:1400px}
+.fc-btn{display:block;width:100%;aspect-ratio:4/4.7;min-height:330px;padding:0;margin:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:24px}
+.fc-btn:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+.fc-inner{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.fc-btn[aria-pressed=true] .fc-inner{transform:rotateY(180deg)}
+.fc-front,.fc-back{position:absolute;inset:0;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:linear-gradient(160deg,rgba(40,26,110,.9),rgba(18,11,58,.95));border:1px solid var(--line);-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:border-color .3s,box-shadow .3s}
+.fc-back{transform:rotateY(180deg);padding:22px 22px 20px;background:linear-gradient(160deg,rgba(60,36,150,.95),rgba(22,14,69,.98))}
+.fc-front img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;flex:none}
+.fc-front .fc-title{display:block;padding:16px 20px 0;font:600 21px/1.25 var(--disp);color:var(--ink)}
+.fc-front .badge{top:14px;right:14px}
+.fc-front .fc-hint,.fc-back .fc-hint{display:block;margin-top:auto;padding:10px 20px 16px;font-size:13px;color:var(--mut);font-weight:600}
+.fc-back .fc-hint{padding:10px 0 0}
+.fc-back .fc-title{display:block;font:600 20px/1.25 var(--disp);color:var(--cyan);margin-bottom:10px}
+.fc-back .fc-text{display:block;font-size:15px;line-height:1.5;color:var(--ink);overflow:auto;-webkit-overflow-scrolling:touch}
+.fc:hover .fc-front,.fc:hover .fc-back{border-color:rgba(63,227,236,.5);box-shadow:0 18px 50px rgba(0,0,0,.4),0 0 30px rgba(155,107,255,.2)}
+@media(hover:hover){.fc-btn[aria-pressed=false]:hover .fc-inner{transform:translateY(-4px) rotateY(0deg)}}
+.fc-link{display:none;position:absolute;right:22px;bottom:16px;z-index:2;color:var(--gold);font-weight:700;text-decoration:none;font-size:15px}
+.fc-link:hover{text-decoration:underline}
+.fc-btn[aria-pressed=true]+.fc-link{display:inline-block}
+.fc:has(.fc-link) .fc-back .fc-hint{padding-right:150px}
+.b-free{color:#8df5a2;background:rgba(80,220,120,.12);border:1px solid rgba(80,220,120,.45)}
+/* ohne JavaScript: beide Seiten untereinander zeigen */
+.no-js .fc-btn{aspect-ratio:auto;height:auto;cursor:default}
+.no-js .fc-inner{transform:none!important}
+.no-js .fc-front,.no-js .fc-back{position:static;transform:none;height:auto;backface-visibility:visible}
+.no-js .fc-back{margin-top:8px}
+.no-js .fc-hint{display:none}
+.no-js .fc-link{display:inline-block;position:static;margin-top:8px}
+/* weniger Bewegung: nicht drehen, nur umschalten */
+@media (prefers-reduced-motion:reduce){
+  .fc-inner{transition:none}
+  .fc-btn[aria-pressed=true] .fc-inner{transform:none}
+  .fc-btn[aria-pressed=false]:hover .fc-inner{transform:none}
+  .fc-back{transform:none;opacity:0;visibility:hidden;transition:opacity .25s}
+  .fc-btn[aria-pressed=true] .fc-back{opacity:1;visibility:visible}
+  .fc-btn[aria-pressed=true] .fc-front{opacity:0;visibility:hidden}
+  .fc-front{transition:opacity .25s}
+}

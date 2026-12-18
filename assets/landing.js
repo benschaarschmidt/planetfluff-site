@@ -66,3 +66,19 @@
   var pre=function(){sc.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})};
   sc.querySelector('[role=tablist]').addEventListener('pointerenter',pre,{once:true});sc.querySelector('[role=tablist]').addEventListener('focusin',pre,{once:true});
   sel(tabs[0]);sc.querySelector('.ed.show')&&sc.querySelector('.ed.show').classList.remove('show')})();
+
+/* Spielinhalte: Kacheln umdrehen (Klick/Tipp, Enter/Space über den Button; aria-pressed + aria-hidden) */
+(function(){
+  var cards=document.querySelectorAll('.fc-btn');if(!cards.length)return;
+  function set(b,on){
+    b.setAttribute('aria-pressed',on?'true':'false');
+    var f=b.querySelector('.fc-front'),k=b.querySelector('.fc-back');
+    if(f)f.setAttribute('aria-hidden',on?'true':'false');
+    if(k)k.setAttribute('aria-hidden',on?'false':'true');
+  }
+  cards.forEach(function(b){
+    set(b,false);
+    b.addEventListener('click',function(){set(b,b.getAttribute('aria-pressed')!=='true')});
+    b.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-pressed')==='true'){set(b,false)}});
+  });
+})();

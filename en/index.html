@@ -48,7 +48,7 @@
     <a class="brand" href="#top"><img src="../apple-touch-icon.png" alt="" width="34" height="34">Planet Fluff</a>
     <nav class="main" aria-label="Main navigation">
       <a class="hide-s" href="#so-gehts">How it works</a>
-      <a class="hide-s" href="#features">Game</a>
+      <a class="hide-s" href="#features">Inside</a>
       <a class="hide-s" href="#was-kommt">What's next</a>
       <a class="hide-s hl" href="#sauger">Our vacuum</a>
       <a class="hide-s" href="#eltern">For parents</a>
@@ -165,28 +165,485 @@
   </div>
 </section>
 
-<section id="features">
+<!-- spielinhalte:start -->
+<section class="spielinhalte" id="features">
   <div class="wrap">
     <p class="eyebrow">What is inside</p>
-    <h2>Real floor, real rewards</h2>
-    <p class="intro">Planet Fluff only rewards what really gets clean. In return there is plenty to collect, achieve and celebrate.</p>
-    <div class="bento">
-      <article class="card feat wide rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><h3>Points, combos, levels</h3><p>Catch creatures in quick succession to build a combo of up to 2.5 times. Every point takes you closer to the next level.</p></article>
-      <article class="card feat rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2" stroke-dasharray="2 2"/></svg></div><h3>The collection</h3><p>Lots of different dust creatures. Undiscovered ones only show as shadows. Who finds them all?</p></article>
-      <article class="card feat rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div><h3>Missions and streaks</h3><p>New missions every day, plus weekly missions. Vacuum on consecutive days to build a streak.</p></article>
-      <article class="card feat rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 3 7 6 7 10a7 7 0 0 1-14 0c0-4 3-7 7-10z"/><path d="M9 14h.01M15 14h.01"/></svg></div><h3>The weekly boss</h3><p>Vacuum diligently all week and the boss of the week shows up. He is tough, and taking breaks makes him stronger again.</p></article>
-      <article class="card feat wide rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 20c.6-3.4 2.8-5.5 5.5-5.5s4.9 2.1 5.5 5.5M14 15.4c.9-.6 1.9-.9 3-.9 2.3 0 4 1.8 4.5 4.5"/></svg></div><h3>Fluff Family</h3><p>Parents set up child profiles, hand out tasks worth stars and confirm what is done. Savings goals make the stars count.</p></article>
-      <article class="card feat rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div><h3>Leaderboards</h3><p>Who vacuums most this week? For players, friends and families, only if you switch them on.</p></article>
-      <article class="card feat wide rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></div><h3>Different worlds</h3><p>Classic fluff, gross and funny, everyday chaos or full-on rage at the dust bunnies: every world has its own creatures and its own humour.</p></article>
-      <article class="card feat wide rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg></div><h3>Any vacuum works</h3><p>Whatever the make: Planet Fluff works with any vacuum that has a tube, whether a classic corded vacuum or a cordless stick. Nothing on the vacuum needs to change.</p></article>
+    <h2>This is what Planet Fluff is made of</h2>
+    <p class="intro">Every tile is one feature. Tap it to flip it over for a short explanation of how it works. The app is free; only extensions and new worlds cost money.</p>
+    <p class="plan-note">✦ Tiles marked "Soon" are not in the test version yet.</p>
+    <h3 class="rm-h" id="g-spielen">Playing</h3>
+    <div class="fc-grid">
+      <div class="fc rv" data-fc="sauger-controller">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-sauger-controller-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/sauger-controller.webp" alt="Phone in a blue holder on a vacuum tube above a carpet, world selection on screen" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">The vacuum becomes the controller</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-sauger-controller-back">
+              <span class="fc-title">The vacuum becomes the controller</span>
+              <span class="fc-text">The phone sits in a holder on the vacuum tube, camera facing the floor. Dust creatures appear in the camera view on your real floor. Run the vacuum over them with the motor on until they are sucked up. The app hears whether the motor is running. Without a holder you can play handheld, for half the points.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="jeder-sauger">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-jeder-sauger-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/jeder-sauger.webp" alt="Phone in a holder on the tube of a classic corded canister vacuum" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Any vacuum with a tube works</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-jeder-sauger-back">
+              <span class="fc-title">Any vacuum with a tube works</span>
+              <span class="fc-text">Whatever the make: Planet Fluff works with any vacuum cleaner that has a tube, a classic corded one just as well as a cordless one. The long tube of a canister vacuum is actually ideal. Nothing on the vacuum is changed. Robot vacuums are not supported.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="punkte">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-punkte-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/punkte.webp" alt="Two dust creatures with point numbers and a combo meter" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Points, combos and levels</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-punkte-back">
+              <span class="fc-title">Points, combos and levels</span>
+              <span class="fc-text">Every creature you suck up earns points, but only while the motor is running. Catch several in quick succession to build a combo of up to 2.5 times. Points are also experience: they take you up level by level. Running does not help, moves that are too fast earn nothing.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="sammlung">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-sammlung-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/sammlung.webp" alt="Grid of eight collection cards, two shown only as shadows" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">The collection</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-sammlung-back">
+              <span class="fc-title">The collection</span>
+              <span class="fc-text">More than 60 dust creatures across four worlds, each with its own little story. Creatures you have not discovered yet only show as shadows. The collection also holds your rewards: league, titles, nozzle effects and themes.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="glitzer">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-glitzer-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/glitzer.webp" alt="Fussel with a golden ring and sparks, Krümel next to it" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Glitter creatures and giants</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-glitzer-back">
+              <span class="fc-title">Glitter creatures and giants</span>
+              <span class="fc-text">Roughly one in fifty creatures glitters: golden ring, sparks, 25 extra fluffs and its own page in the collection. Every creature also has its own size, and now and then a giant stands in the room. The catch area stays the same.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="missionen">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-missionen-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/missionen.webp" alt="Missions screen with daily and weekly tasks" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Missions and streaks</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-missionen-back">
+              <span class="fc-title">Missions and streaks</span>
+              <span class="fc-text">Three new missions every day, such as vacuum for 10 minutes or catch 10 creatures, plus weekly missions with bigger rewards. Vacuum on several days in a row to build a streak. Day cards show which special rule applies right now.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="wochenboss">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-wochenboss-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/wochenboss.webp" alt="Under-bed Titan between Evil Queen and Medusa, with a health bar below" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">The weekly boss</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-wochenboss-back">
+              <span class="fc-title">The weekly boss</span>
+              <span class="fc-text">Once a week a boss appears in a room as soon as you have vacuumed 20 m² there. Four bosses take turns: Under-bed Titan, Flake Bear, Evil Queen and Medusa. They are tough, and taking breaks makes them stronger again.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="happyhour">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-happyhour-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/happyhour.webp" alt="Alarm clock creature and a big times-two sign" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Happy Hour and Mystery Monday</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-happyhour-back">
+              <span class="fc-title">Happy Hour and Mystery Monday</span>
+              <span class="fc-text">On about three days a week there is an unannounced 30-minute Happy Hour with double fluffs. Mondays bring a surprise rule: Giant Monday, Sleepyhead Monday, Glitter Monday, rare guests or Fluff Monday. The session announces the rule, the summary counts the bonus.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="tageszeit">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-tageszeit-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/tageszeit.webp" alt="Button Owl under moon and sun, next to a glowing night creature" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Time of day and weekend guest</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-tageszeit-back">
+              <span class="fc-title">Time of day and weekend guest</span>
+              <span class="fc-text">In the morning between 6 and 10 the creatures are sleepy and easier to catch. In the evening between 7 and 11 pm they glow. At the weekend a guest from another world drops by. Only the time of day counts, no location and no weather.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="flusen">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-flusen-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/flusen.webp" alt="Golden fluff coins next to Fussel" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Fluffs: the in-game currency</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-flusen-back">
+              <span class="fc-title">Fluffs: the in-game currency</span>
+              <span class="fc-text">Every experience point earns one fluff. Fluffs come from vacuuming only, double during Happy Hour. Spend them in the collection: on nozzle effects and themes, to free the next creature, to rescue a broken streak or to unlock worlds. Fluffs are the only currency in the game.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="effekte">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-effekte-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/effekte.webp" alt="Vacuum nozzle with a glowing cyan ring, three more colours above" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Nozzle effects and titles</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-effekte-back">
+              <span class="fc-title">Nozzle effects and titles</span>
+              <span class="fc-text">In the camera view the nozzle gets a glowing ring: Neon, Ice Blue, Ember or Violet. Effects, titles and app themes are earned through conditions, such as a three-day streak or 100 m² vacuumed, or bought with fluffs. All purely cosmetic.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="raeume">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-raeume-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/raeume.webp" alt="Three room cards, each with a dust creature" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Rooms and homes</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-raeume-back">
+              <span class="fc-title">Rooms and homes</span>
+              <span class="fc-text">Set up your rooms, for example kids room or kitchen. The app recognises the room while vacuuming and remembers how much was cleaned there. In Fluff Family the rooms are shared by everyone, even across several homes. A room's maps stay on the device.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="schatz">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-schatz-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/schatz.webp" alt="Treasure chest inside coloured rings from blue to red" width="800" height="600" loading="lazy" decoding="async">
+              <span class="badge b-soon">Soon</span>
+              <span class="fc-title">Treasure hunt</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-schatz-back">
+              <span class="fc-title">Treasure hunt</span>
+              <span class="fc-text">Coming soon: somewhere in the room lies a hidden treasure. The ring on the nozzle shows cold, warm or hot in blue, orange or red. Vacuum back and forth until the chest is found, no time pressure, within a normal session. Inside: fluffs or a collectible.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="babies">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-babies-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/babies.webp" alt="Baby fluff with a nightcap between Krümel and Funkelchen" width="800" height="600" loading="lazy" decoding="async">
+              <span class="badge b-soon">Soon</span>
+              <span class="fc-title">Baby fluffs</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-babies-back">
+              <span class="fc-title">Baby fluffs</span>
+              <span class="fc-text">Coming soon: a lost baby fluff sits in the room and wants to get back to its nest. You gently guide it there with the vacuum, no time pressure, at most once per session. Four babies are already designed: caterpillar, bunny, chick and bobble ball.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
     </div>
-    <div class="gallery" aria-label="Screenshots from the app">
-      <figure><div class="phone"><img src="../assets/shots/missions.webp" alt="Missions screen with daily and weekly tasks" width="540" height="960" loading="lazy"></div><figcaption>Missions</figcaption></figure>
-      <figure><div class="phone"><img src="../assets/shots/family.webp" alt="Fluff Family screen with family code" width="540" height="960" loading="lazy"></div><figcaption>Fluff Family</figcaption></figure>
-      <figure><div class="phone"><img src="../assets/shots/arena.webp" alt="Arena screen: play together" width="540" height="960" loading="lazy"></div><figcaption>Arena</figcaption></figure>
-      <figure><div class="phone"><img src="../assets/shots/profile.webp" alt="Profile screen with vacuum settings" width="540" height="960" loading="lazy"></div><figcaption>Your vacuum</figcaption></figure>
+    <h3 class="rm-h" id="g-welten">Worlds</h3>
+    <div class="fc-grid">
+      <div class="fc rv" data-fc="welt-classic">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-welt-classic-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/welt-classic.webp" alt="Fussel, Krümel, Wollmaus and Funkelchen" width="800" height="600" loading="lazy" decoding="async">
+              <span class="badge b-free">Free</span>
+              <span class="fc-title">Classic Fluff</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-welt-classic-back">
+              <span class="fc-title">Classic Fluff</span>
+              <span class="fc-text">The base world, completely free: 17 fluffy creatures such as Fussel, Krümel, Wollmaus and Funkelchen, plus the Under-bed Titan as boss. Some just float around, others flee from the nozzle or hold on tight.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="welt-gross">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-welt-gross-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/welt-gross.webp" alt="Fridge Monster, Brösel, Stinky Sock and Cheese Foot" width="800" height="600" loading="lazy" decoding="async">
+              <span class="badge b-free">Free to level 10</span>
+              <span class="fc-title">Gross &amp; Funny</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-welt-gross-back">
+              <span class="fc-title">Gross &amp; Funny</span>
+              <span class="fc-text">Gross and funny: 12 creatures such as Fridge Monster, Stinky Sock, Cheese Foot and Mouldy Bread, more densely populated than Classic Fluff. Free up to world level 10, after that you unlock the world with a purchase or 3000 fluffs.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="welt-chaos">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-welt-chaos-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/welt-chaos.webp" alt="Monday Morning, Cable Tangle, Shrill Alarm and Tax Return" width="800" height="600" loading="lazy" decoding="async">
+              <span class="badge b-plan">Extension</span>
+              <span class="fc-title">Everyday Chaos</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-welt-chaos-back">
+              <span class="fc-title">Everyday Chaos</span>
+              <span class="fc-text">Everyday life strikes back: Monday Morning, Cable Tangle, Shrill Alarm, Tax Return and eight more creatures. The twist: they arrive in waves that keep growing. Unlock with a purchase or 6000 fluffs.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="welt-rage">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-welt-rage-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/welt-rage.webp" alt="Dust Dracula, Grinning Cat, Gingerbread Witch and Napoleon" width="800" height="600" loading="lazy" decoding="async">
+              <span class="badge b-plan">Ages 12+</span>
+              <span class="fc-title">Rage Vacuum</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-welt-rage-back">
+              <span class="fc-title">Rage Vacuum</span>
+              <span class="fc-text">Full-on rage at the dust bunnies: 24 opponents, from fairy-tale villains like Dust Dracula, Gingerbread Witch and Grinning Cat to figures from the history books. The combo goes up to 4 times here. Ages 12 and up, locked for younger child profiles. Unlock with a purchase or 6000 fluffs.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="welt-fiesta">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-welt-fiesta-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/welt-fiesta.webp" alt="Four anime creatures: Grandmaster Yarn Ball, Pillow Colossus, Carpet Roll and Waggle Bunny" width="800" height="600" loading="lazy" decoding="async">
+              <span class="badge b-soon">Soon</span>
+              <span class="fc-title">Fluff Fiesta</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-welt-fiesta-back">
+              <span class="fc-title">Fluff Fiesta</span>
+              <span class="fc-text">Coming soon: an anime-style world with 12 new creatures of our own, from Grandmaster Yarn Ball via Pillow Colossus and Waggle Bunny to Pillow Moon. Unlocked with fluffs. The characters are final, they are being built into the app now.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="weihnachten">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-weihnachten-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/weihnachten.webp" alt="Fluff Elf and Fluff Reindeer in the snow" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Christmas season</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-weihnachten-back">
+              <span class="fc-title">Christmas season</span>
+              <span class="fc-text">From 20 December to 6 January the creatures wear Santa hats, it snows in the game, and from 24 to 26 December a Happy Hour with double fluffs runs. The season returns every year by itself and is free. Fluff Elf and Fluff Reindeer as seasonal creatures are coming soon.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
     </div>
-    <p class="note center">Screenshots from the beta version.</p>
+    <h3 class="rm-h" id="g-gemeinsam">Together</h3>
+    <div class="fc-grid">
+      <div class="fc rv" data-fc="live-event">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-live-event-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/live-event.webp" alt="Arena screen: play together" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Live event with the weekly boss</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-live-event-back">
+              <span class="fc-title">Live event with the weekly boss</span>
+              <span class="fc-text">Once a week everyone vacuums at the same time against a shared boss. He has one health bar for the whole week: once signed up, every vacuuming round from Monday on hits him, the showdown is on Saturday at 10 am. You see the bar on the Arena card, in the start banner and during every session. Joining takes one tap.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="gruppen">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-gruppen-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/gruppen.webp" alt="Arena screen with groups and live event" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Groups with their own events</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-gruppen-back">
+              <span class="fc-title">Groups with their own events</span>
+              <span class="fc-text">Found a group for friends or neighbours and share the group code. Whoever founded the group schedules events, up to three at a time within the next 60 days. All members see the date, sign up and then vacuum together against a boss. Up to five groups per player.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="liga">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-liga-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/liga.webp" alt="Four trophies in bronze, silver, gold and diamond" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Leaderboards and leagues</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-liga-back">
+              <span class="fc-title">Leaderboards and leagues</span>
+              <span class="fc-text">Who vacuums most this week? Leaderboards exist for players, friends and families, for the week and all time. All your experience points together decide your league: Bronze, Silver, Gold, Diamond. Add friends with a friend code. All of it only if you switch it on; unfamiliar names can be reported or hidden.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <h3 class="rm-h" id="g-family">Fluff Family</h3>
+    <div class="fc-grid">
+      <div class="fc rv" data-fc="family">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-family-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/family.webp" alt="Fluff Family screen with family code" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Child profiles with a parent code</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-family-back">
+              <span class="fc-title">Child profiles with a parent code</span>
+              <span class="fc-text">Parents found the family and create child profiles, no e-mail address needed: nickname from a list, age group, done. A child's phone joins with the family code and a device code from the parents that is valid for 15 minutes. Parents give consent on their own phone. A second parent can join.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="fc rv" data-fc="sterne">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-sterne-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/sterne.webp" alt="Task list with ticks and golden stars" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Tasks, stars and wishes</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-sterne-back">
+              <span class="fc-title">Tasks, stars and wishes</span>
+              <span class="fc-text">Parents hand out tasks like "vacuum the kids room" with a time span and decide how many stars they are worth. Once the child has vacuumed the room, the app notices by itself; parents only confirm. With the stars the child saves up for a wish, say the cinema for 30 stars. The app pays out nothing, what a star is worth is up to your family.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <h3 class="rm-h" id="g-rund">Around the vacuum</h3>
+    <div class="fc-grid">
+      <div class="fc rv" data-fc="halter-druck">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-halter-druck-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/halter-druck.webp" alt="Printed blue holder in PETG" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Print-your-own holder</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-halter-druck-back">
+              <span class="fc-title">Print-your-own holder</span>
+              <span class="fc-text">Our phone holder for the vacuum tube as a free 3D print model in sizes M and L, with a print guide. The file is on our holder page and on Printables, MakerWorld and Thingiverse.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+        <a class="fc-link" href="holder.html">To the holder page →</a>
+      </div>
+      <div class="fc rv" data-fc="halter-kauf">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-halter-kauf-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/halter-kauf.webp" alt="Phone in a holder on the vacuum tube, world selection on screen" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">Holders to buy</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-halter-kauf-back">
+              <span class="fc-title">Holders to buy</span>
+              <span class="fc-text">No 3D printer? Ready-made holders with wrap-around legs or a clamp and ball joint hold the phone across the tube, from about €3. We have put together suitable models on the holder page.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+        <a class="fc-link" href="holder.html">See the options →</a>
+      </div>
+      <div class="fc rv" data-fc="ohne-konto">
+        <button type="button" class="fc-btn" aria-pressed="false" aria-controls="fc-ohne-konto-back">
+          <span class="fc-inner">
+            <span class="fc-front">
+              <img src="../assets/kacheln/ohne-konto.webp" alt="Profile screen with vacuum settings" width="800" height="600" loading="lazy" decoding="async">
+              <span class="fc-title">No account, no internet needed</span>
+              <span class="fc-hint" aria-hidden="true">Tap to flip ↻</span>
+            </span>
+            <span class="fc-back" id="fc-ohne-konto-back">
+              <span class="fc-title">No account, no internet needed</span>
+              <span class="fc-text">Your progress lives on the device. You can play without an account and without internet. An account from age 16 is only needed for extras: backup, leaderboards, groups and Fluff Family. Children join through the family profile. Camera image and sound are never stored.</span>
+              <span class="fc-hint" aria-hidden="true">Back ↺</span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
     <div class="crew2" aria-label="Some dust creatures">
       <figure><img src="../assets/fluffs/fussel.webp" alt="" width="200" height="200" loading="lazy">Fussel</figure>
       <figure><img src="../assets/fluffs/kruemel.webp" alt="" width="200" height="200" loading="lazy">Krümel</figure>
@@ -198,6 +655,7 @@
     </div>
   </div>
 </section>
+<!-- spielinhalte:end -->
 
 
 <section class="roadmap" id="was-kommt">
@@ -209,16 +667,10 @@
     <h3 class="rm-h">In the game</h3>
     <div class="rm rm-game">
       <article class="tc gc rv">
-        <span class="badge b-soon">Soon</span>
-        <div class="figs"><img src="../assets/fluffs3d/funkelchen.webp" alt="" width="104" height="104" loading="lazy"></div>
-        <h3>A lively week</h3>
-        <p>Happy Hour with double fluffs, Mystery Monday, glitter monsters and special monsters for morning and night. Every world can also be unlocked with fluffs.</p>
-      </article>
-      <article class="tc gc rv">
-        <span class="badge b-soon">Soon</span>
+        <span class="badge b-plan">Planned</span>
         <div class="figs"><img src="../assets/fluffs3d/baby_a.webp" alt="" width="104" height="104" loading="lazy"><img src="../assets/fluffs3d/xmas_wichtel.webp" alt="" width="104" height="104" loading="lazy"></div>
-        <h3>Seek and find</h3>
-        <p>A treasure hunt with cold, warm, hot. Bring baby fluffs back to their nest. At Christmas, elves and reindeer arrive.</p>
+        <h3>Expeditions</h3>
+        <p>Explore every room bit by bit: the fog lifts over several sessions, and at the end a secret room creature waits to be collected.</p>
       </article>
       <article class="tc gc rv">
         <span class="badge b-plan">Planned</span>
@@ -260,18 +712,6 @@
         <p>Stick and handheld with a built-in game display, in two designs. <span class="more">See the concept images ↑</span></p>
       </a>
 
-      <a class="tc tc-link rv" href="holder.html">
-        <span class="badge b-soon">New</span>
-        <img class="tc-ph" src="../assets/halter/am-sauger-weltwahl-600.webp" srcset="../assets/halter/am-sauger-weltwahl-600.webp 600w, ../assets/halter/am-sauger-weltwahl-960.webp 960w" sizes="(max-width:760px) 90vw, 360px" alt="Phone in the blue Planet Fluff holder on a vacuum tube" width="600" height="800" loading="lazy">
-        <h3>Print-your-own holder</h3>
-        <p>A phone holder for the vacuum tube as a free 3D print model, with print guide. <span class="more">To the download →</span></p>
-      </a>
-      <a class="tc tc-link rv" href="holder.html">
-        <span class="badge b-soon">New</span>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14l-1.5 13h-11z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></div>
-        <h3>Holders to buy</h3>
-        <p>No 3D printer? Ready-made holders with wrap-around legs or a clamp and ball joint hold the phone across the tube, from about €3. <span class="more">See the options →</span></p>
-      </a>
       <article class="tc rv">
         <span class="badge b-plan">Planned</span>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="8" height="12" rx="3"/><path d="M12 16v4M8 8H5M8 12H5"/><path d="M19 6c1.3 1.6 1.3 4.4 0 6M17.5 7.5c.6.8.6 2.2 0 3"/></svg></div>
