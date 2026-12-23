@@ -159,7 +159,7 @@
       mv.setAttribute('camera-orbit','-25deg 78deg auto');mv.setAttribute('field-of-view','26deg');
       mv.setAttribute('shadow-intensity','0');mv.setAttribute('exposure','1.05');mv.setAttribute('tone-mapping','neutral');
       if(!reduce){mv.setAttribute('auto-rotate','');mv.setAttribute('auto-rotate-delay','0');mv.setAttribute('rotation-per-second','28deg')}
-      mv.setAttribute('aria-hidden','true');mv.tabIndex=-1;
+      mv.setAttribute('aria-hidden','true');mv.tabIndex=-1;b.setAttribute('aria-hidden','true');b.setAttribute('inert','');
       mv.addEventListener('load',function(){b.classList.add('live')},{once:true});
       mv.addEventListener('error',function(){mv.remove()},{once:true});
       b.appendChild(mv);

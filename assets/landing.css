@@ -355,3 +355,10 @@ nav.main .menu a{white-space:nowrap}
 @media(min-width:960px){.fc-grid>.fc:last-child:nth-child(3n+1){grid-column:2}}
 .fc-count{display:none}
 @media(max-width:619.98px){.fc-count{display:block;margin:-6px 0 14px;text-align:right;font:600 13px/1 var(--disp);letter-spacing:.08em;color:var(--mut)}}
+
+/* 2026-12-24 Runde 3: 3D-Figur steht im Kartenkörper neben dem Titel statt über dem gemalten Bild; Hinweis ohne Umbruch */
+.fc-front>.fc-3d{right:4%;bottom:6px;width:36%;max-width:170px}
+.fc-front:has(>.fc-3d) .fc-cat,.fc-front:has(>.fc-3d) .fc-title,.fc-front:has(>.fc-3d) .fc-sub,.fc-front:has(>.fc-3d) .fc-hint{padding-right:calc(min(36%,170px) + 6%)}
+.fc-front .fc-hint{white-space:nowrap}
+@media(max-width:359.98px){.fc-front .fc-hint{font-size:13px}}
+@media(prefers-reduced-motion:reduce){/* Runde 3 rm */.badge::before,.badge::after{animation:none!important}}
