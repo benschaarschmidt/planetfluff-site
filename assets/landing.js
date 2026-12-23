@@ -84,15 +84,34 @@
   function fit(){
     document.querySelectorAll('.fc-grid').forEach(function(g){
       var t=g.querySelectorAll('.fc-back .fc-text');if(!t.length)return;
+      var bs=g.querySelectorAll('.fc-btn'),i;
+      for(i=0;i<bs.length;i++)bs[i].style.minHeight='';
       var px=24;
       for(;px>15;px-=.5){
         g.style.setProperty('--fc-fs',px+'px');
-        var ok=true;for(var i=0;i<t.length;i++){if(t[i].scrollHeight>t[i].clientHeight+1){ok=false;break}}
+        var ok=true;for(i=0;i<t.length;i++){if(t[i].scrollHeight>t[i].clientHeight+1){ok=false;break}}
         if(ok)break;
       }
       g.style.setProperty('--fc-fs',px+'px');
+      /* Passt der Text auch bei 15 px nicht (schmale Bildschirme, Zoom): Karten der Gruppe höher machen statt abschneiden */
+      var extra=0;for(i=0;i<t.length;i++){extra=Math.max(extra,t[i].scrollHeight-t[i].clientHeight)}
+      if(extra>1){var h=0;for(i=0;i<bs.length;i++)h=Math.max(h,bs[i].offsetHeight);for(i=0;i<bs.length;i++)bs[i].style.minHeight=Math.ceil(h+extra+6)+'px'}
     });
   }
+  /* Mit Maus "Klicken", mit Finger "Antippen" */
+  if(window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    document.querySelectorAll('.fc-front .fc-hint').forEach(function(h){
+      h.textContent=h.textContent.replace('Antippen zum Umdrehen','Klicken zum Umdrehen').replace('Tap to flip','Click to flip');
+    });
+  }
+  /* Handy-Wischreihen: Positionsanzeige "3 / 12" */
+  document.querySelectorAll('.fc-grid').forEach(function(g){
+    var n=g.children.length;if(n<2)return;
+    var c=document.createElement('p');c.className='fc-count';c.setAttribute('aria-hidden','true');c.textContent='1 / '+n;
+    g.parentNode.insertBefore(c,g.nextSibling);
+    var raf=0;g.addEventListener('scroll',function(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;
+      var w=g.children[0].getBoundingClientRect().width+16;c.textContent=Math.min(n,Math.round(g.scrollLeft/w)+1)+' / '+n})},{passive:true});
+  });
   var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,150)},{passive:true});
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   window.addEventListener('load',fit);fit();
