@@ -117,3 +117,35 @@
   var onMq=function(e){if(!e.matches&&isOpen())set(false)};
   if(mq.addEventListener)mq.addEventListener('change',onMq);else if(mq.addListener)mq.addListener(onMq);
 })();
+
+/* 3D-Figuren der neuen Welten: model-viewer 4.4.0 (Apache-2.0, selbst gehostet) erst laden, wenn eine Kachel ins Bild kommt.
+   Rückfall: das Standbild bleibt (kein WebGL, Datensparmodus, kein IntersectionObserver). Weniger Bewegung: keine Drehung. */
+(function(){
+  var w=window,d=document,box=d.querySelectorAll('.fc-3d[data-glb]');if(!box.length)return;
+  var c=navigator.connection||{};if(c.saveData||/(^|-)2g$/.test(c.effectiveType||''))return;
+  if(!('IntersectionObserver' in w)||!w.customElements)return;
+  try{var cv=d.createElement('canvas');if(!(cv.getContext('webgl2')||cv.getContext('webgl')))return}catch(e){return}
+  var reduce=w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var src=(d.querySelector('script[src*="landing.js"]')||{}).src||'';
+  var lib=src.replace(/landing\.js.*$/,'vendor/model-viewer-4.4.0.min.js');
+  var loading=null;
+  function load(){if(!loading){loading=new Promise(function(ok,no){var s=d.createElement('script');s.type='module';s.src=lib;s.onload=ok;s.onerror=no;d.head.appendChild(s)}).then(function(){return customElements.whenDefined('model-viewer')})}return loading}
+  function mount(b){
+    load().then(function(){
+      var mv=d.createElement('model-viewer');var img=b.querySelector('img');
+      mv.setAttribute('src',b.getAttribute('data-glb'));
+      mv.setAttribute('alt',b.getAttribute('data-label')||'');
+      mv.setAttribute('loading','eager');mv.setAttribute('reveal','auto');
+      mv.setAttribute('interaction-prompt','none');mv.setAttribute('disable-zoom','');mv.setAttribute('disable-pan','');mv.setAttribute('disable-tap','');
+      mv.setAttribute('camera-orbit','-25deg 78deg auto');mv.setAttribute('field-of-view','26deg');
+      mv.setAttribute('shadow-intensity','0');mv.setAttribute('exposure','1.05');mv.setAttribute('tone-mapping','neutral');
+      if(!reduce){mv.setAttribute('auto-rotate','');mv.setAttribute('auto-rotate-delay','0');mv.setAttribute('rotation-per-second','28deg')}
+      mv.setAttribute('aria-hidden','true');mv.tabIndex=-1;
+      mv.addEventListener('load',function(){b.classList.add('live')},{once:true});
+      mv.addEventListener('error',function(){mv.remove()},{once:true});
+      b.appendChild(mv);
+    }).catch(function(){});
+  }
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);mount(e.target)}})},{rootMargin:'200px 200px'});
+  box.forEach(function(b){io.observe(b)});
+})();
