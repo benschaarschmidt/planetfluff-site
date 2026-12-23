@@ -27,6 +27,8 @@
 <meta property="og:image:alt" content="Concept image: a child vacuuming with the pink Planet Fluff vacuum with a game display. Coming to Kickstarter.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" imagesrcset="../assets/planet-mobile.webp 268w, ../assets/planet.webp 536w" imagesizes="(max-width: 600px) 268px, 536px" fetchpriority="high">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'">
 <link rel="stylesheet" href="../assets/site.css?v=20261218f">
 <link rel="stylesheet" href="../assets/landing.css?v=20261224b">
 <script type="application/ld+json">
@@ -73,7 +75,7 @@
     <button class="fl" type="button" aria-label="Catch a fluff"><img src="../assets/fluffs/broesel.webp" alt="" width="200" height="200"></button>
   </div>
   <div class="wrap">
-    <div class="planet-wrap"><img src="../assets/planet.webp" width="536" height="376" alt="Planet Fluff: a fluffy purple planet with eyes and a glowing ring" fetchpriority="high"></div>
+    <div class="planet-wrap"><img src="../assets/planet.webp" srcset="../assets/planet-mobile.webp 268w, ../assets/planet.webp 536w" sizes="(max-width: 600px) 268px, 536px" width="536" height="376" loading="eager" decoding="sync" alt="Planet Fluff: a fluffy purple planet with eyes and a glowing ring" fetchpriority="high"></div>
     <p class="soon"><i></i>Coming soon to the App Store and Google Play</p>
     <h1>Vacuuming becomes <span class="g">a game.</span></h1>
     <p class="lead">Fluffy dust creatures are hiding on your floor. Phone on the vacuum, spot the fluffs, suck them up. Points only count for real vacuuming.</p>

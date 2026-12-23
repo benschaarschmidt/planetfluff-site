@@ -362,3 +362,5 @@ nav.main .menu a{white-space:nowrap}
 .fc-front .fc-hint{white-space:nowrap}
 @media(max-width:359.98px){.fc-front .fc-hint{font-size:13px}}
 @media(prefers-reduced-motion:reduce){/* Runde 3 rm */.badge::before,.badge::after{animation:none!important}}
+/* Leistung: Abschnitte unterhalb des Heros erst bei Bedarf rendern */
+@supports (content-visibility:auto){main>section:not(.hero2){content-visibility:auto;contain-intrinsic-size:auto 900px}}

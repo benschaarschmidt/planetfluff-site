@@ -81,22 +81,25 @@
     b.addEventListener('click',function(){set(b,b.getAttribute('aria-pressed')!=='true')});
     b.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-pressed')==='true'){set(b,false)}});
   });  /* Rückseiten-Schrift so groß wie möglich, je Gruppe einheitlich, ohne dass Text abgeschnitten wird */
+  function over(t){for(var i=0;i<t.length;i++){if(t[i].scrollHeight>t[i].clientHeight+1)return true}return false}
+  function fitGrid(g){
+    var t=g.querySelectorAll('.fc-back .fc-text');if(!t.length)return;
+    var bs=g.querySelectorAll('.fc-btn'),i;
+    for(i=0;i<bs.length;i++)bs[i].style.minHeight='';
+    /* größte Schrift zwischen 15 und 24 px (0,5er-Schritte), binär gesucht: wenige Layouts statt 18 */
+    var lo=0,hi=18;
+    while(lo<hi){var mid=Math.ceil((lo+hi)/2);g.style.setProperty('--fc-fs',(15+mid/2)+'px');if(over(t))hi=mid-1;else lo=mid}
+    g.style.setProperty('--fc-fs',(15+lo/2)+'px');
+    /* Passt der Text auch bei 15 px nicht (schmale Bildschirme, Zoom): Karten der Gruppe höher machen statt abschneiden */
+    var extra=0;for(i=0;i<t.length;i++){extra=Math.max(extra,t[i].scrollHeight-t[i].clientHeight)}
+    if(extra>1){var h=0;for(i=0;i<bs.length;i++)h=Math.max(h,bs[i].offsetHeight);for(i=0;i<bs.length;i++)bs[i].style.minHeight=Math.ceil(h+extra+6)+'px'}
+  }
+  /* Eine Gruppe je Task und erst nach dem ersten Bild, damit das Anpassen den Seitenaufbau nicht blockiert */
+  var fq=[],fr=0;
   function fit(){
-    document.querySelectorAll('.fc-grid').forEach(function(g){
-      var t=g.querySelectorAll('.fc-back .fc-text');if(!t.length)return;
-      var bs=g.querySelectorAll('.fc-btn'),i;
-      for(i=0;i<bs.length;i++)bs[i].style.minHeight='';
-      var px=24;
-      for(;px>15;px-=.5){
-        g.style.setProperty('--fc-fs',px+'px');
-        var ok=true;for(i=0;i<t.length;i++){if(t[i].scrollHeight>t[i].clientHeight+1){ok=false;break}}
-        if(ok)break;
-      }
-      g.style.setProperty('--fc-fs',px+'px');
-      /* Passt der Text auch bei 15 px nicht (schmale Bildschirme, Zoom): Karten der Gruppe höher machen statt abschneiden */
-      var extra=0;for(i=0;i<t.length;i++){extra=Math.max(extra,t[i].scrollHeight-t[i].clientHeight)}
-      if(extra>1){var h=0;for(i=0;i<bs.length;i++)h=Math.max(h,bs[i].offsetHeight);for(i=0;i<bs.length;i++)bs[i].style.minHeight=Math.ceil(h+extra+6)+'px'}
-    });
+    if(fr)return;fq=[].slice.call(document.querySelectorAll('.fc-grid'));
+    var step=function(){var g=fq.shift();if(g)fitGrid(g);if(fq.length)fr=setTimeout(step,0);else fr=0};
+    fr=setTimeout(step,0);
   }
   /* Mit Maus "Klicken", mit Finger "Antippen" */
   if(window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
@@ -114,7 +117,7 @@
   });
   var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,150)},{passive:true});
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
-  window.addEventListener('load',fit);fit();
+  window.addEventListener('load',fit);requestAnimationFrame(function(){setTimeout(fit,0)});
 })();
 
 /* Burger-Menü (unter 860 px): aria-expanded, ESC schließt, Link-Klick schließt, Hintergrund scrollt nicht */
