@@ -29,7 +29,7 @@ body.lp{background:var(--bg);overflow-x:hidden}
 /* floating fluffs */
 .fluffs{position:absolute;inset:0;z-index:-1}
 .fl{position:absolute;width:var(--s,74px);height:auto;padding:0;border:0;background:none;cursor:pointer;animation:float var(--d,7s) ease-in-out infinite;animation-delay:var(--dl,0s);filter:drop-shadow(0 8px 18px rgba(0,0,0,.45)) drop-shadow(0 0 14px rgba(155,107,255,.35));transition:transform .25s}
-.fl img{width:100%;height:auto;pointer-events:none}
+.fl img{width:100%;height:auto;pointer-events:none;opacity:0;transition:opacity .6s ease}.fl img.ok{opacity:1}
 .fl:hover{transform:scale(1.12)}
 .fl.caught{animation:catch .7s cubic-bezier(.5,-.4,.7,.2) forwards}
 @keyframes float{0%,100%{translate:0 0;rotate:-4deg}33%{translate:8px -16px;rotate:5deg}66%{translate:-6px 10px;rotate:-1deg}}

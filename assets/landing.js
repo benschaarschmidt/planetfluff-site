@@ -4,6 +4,13 @@
   d.documentElement.classList.remove('no-js');
   var reduce=w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* Fluff-Bilder erst nach dem Planeten (Hero/LCP) laden, damit sie ihm keine Bandbreite nehmen */
+  (function(){var ims=d.querySelectorAll('.fl img[data-src]');if(!ims.length)return;var done=0;
+    function go(){if(done++)return;ims.forEach(function(i){i.addEventListener('load',function(){i.classList.add('ok')});i.src=i.getAttribute('data-src');i.removeAttribute('data-src')})}
+    var p=d.querySelector('.planet-wrap img');
+    if(!p||p.complete)setTimeout(go,0);else{p.addEventListener('load',function(){setTimeout(go,0)});p.addEventListener('error',go)}
+    setTimeout(go,4000)})();
+
   /* reveal on scroll */
   var rv=d.querySelectorAll('.rv');
   if(reduce||!('IntersectionObserver' in w)){rv.forEach(function(e){e.classList.add('in')})}
